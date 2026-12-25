@@ -4,26 +4,26 @@ A sequence of Python fundamentals exercises, with separate solution scripts wher
 
 ## Exercise sets
 
-| Set | Topic | Student exercise | Solution supplied |
-|---|---|---|---|
-| 00 | Basics and fundamentals | `00-python-basics.md` | Yes |
-| 01 | Python basics and syntax | `01-python-basics-and-syntax.md` | Yes |
-| 02 | Input and user interaction | `02-python-input.md` | Yes |
-| 03 | Strings and string methods | `03-python-strings.md` | Yes |
-| 04 | Lists and tuples | `04-python-lists-and-tuples.md` | Yes |
-| 05 | Dictionaries | `05-python-dictionaries.md` | Yes |
-| 05.2 | Tuples | `05-2-python-tuples.md` | Yes |
-| 06 | Sets | `06-python-sets.md` | Yes |
-| 07 | Loops and iteration | `07-python-loops.md` | Yes |
-| 08 | Functions | `08-python-functions.md` | Yes |
-| 09 | File I/O and cumulative integration | `09-python-file-io.md` | **Not supplied** |
+The original Word problem sets have been converted to Markdown for easier reading.
+
+| Set | Student exercise | Solution |
+|---|---|---|
+| 00 | `00 Python Problems-basic.md` | `00 Python Homework.py` |
+| 01 | `01 Python Problems.md` | `01 Python Homework.py` |
+| 02 | `02 Python Problems-input.md` | `02 Python Problems.py` |
+| 03 | `03 Python Problems-strings.md` | `03 Python Homework.py` |
+| 04 | `04 Python Problems Lists and Tuples.md` | `04 Python Problems.py` |
+| 05 | `05 Python Problems Dictionary.md` | `05 Python Problems.py` |
+| 05-2 | `05-2 Python Problems Tuples.md` | `05-2 Python Problems.py` |
+| 06 | `06 Python Problems Sets.md` | `06 Python Problems.py` |
+| 07 | `07 Python Problems Loops.md` | `07 Python Problems.py` |
+| 08 | `08 Python Problems Functions.md` | `08 Python Problems.py` |
+| 09 | `09 Python Problems file io.md` | **Not supplied** |
 
 ## Folder structure
 
 - `exercises/` — Markdown problem sets for students.
 - `answer-keys/` — supplied `.py` solution scripts, kept separate from exercises.
-
-The original Word problem sets are being converted to Markdown for easier reading and contribution on GitHub. The conversion should preserve all exercise instructions and mathematical expressions.
 
 **Important:** Exercise 09 (File I/O) has no corresponding solution script in the supplied archive. No answer key is claimed or included for it.
 
