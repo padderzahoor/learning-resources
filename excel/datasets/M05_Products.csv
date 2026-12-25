@@ -1,0 +1,31 @@
+﻿Prod ID,Product,Category,Price,Stock
+SKU1001,Bluetooth Speaker,Electronics,1499,26
+SKU1002,Wireless Earbuds,Electronics,1999,78
+SKU1003,Power Bank,Electronics,1099,10
+SKU1004,Smart Watch,Electronics,2999,64
+SKU1005,USB-C Cable,Electronics,299,63
+SKU1006,Basmati Rice 5kg,Grocery,649,74
+SKU1007,Toor Dal 1kg,Grocery,165,70
+SKU1008,Cooking Oil 1L,Grocery,155,64
+SKU1009,Tea 500g,Grocery,285,19
+SKU1010,Atta 10kg,Grocery,449,82
+SKU1011,Cotton Kurta,Fashion,799,76
+SKU1012,Denim Jeans,Fashion,1299,61
+SKU1013,Sports Shoes,Fashion,1799,58
+SKU1014,Backpack,Fashion,999,45
+SKU1015,Silk Saree,Fashion,3499,49
+SKU1016,Pressure Cooker,Home & Kitchen,1399,63
+SKU1017,Mixer Grinder,Home & Kitchen,2599,32
+SKU1018,Steel Bottle,Home & Kitchen,349,89
+SKU1019,Bedsheet Set,Home & Kitchen,899,20
+SKU1020,LED Bulb Pack,Home & Kitchen,399,21
+SKU1021,Bluetooth Speaker (Large),Electronics,1599,109
+SKU1022,Wireless Earbuds (Large),Electronics,2099,71
+SKU1023,Power Bank (Large),Electronics,1199,97
+SKU1024,Smart Watch (Large),Electronics,3099,10
+SKU1025,USB-C Cable (Large),Electronics,399,71
+SKU1026,Basmati Rice 5kg (Large),Grocery,749,106
+SKU1027,Toor Dal 1kg (Large),Grocery,265,120
+SKU1028,Cooking Oil 1L (Large),Grocery,255,27
+SKU1029,Tea 500g (Large),Grocery,385,103
+SKU1030,Atta 10kg (Large),Grocery,549,76

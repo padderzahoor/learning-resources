@@ -1,0 +1,351 @@
+﻿Order,Date,Region,Category,Product,Rep,Qty,Price,Discount,Amount
+ORD-50001,2026-02-03,West,Fashion,Silk Saree,Esha Jain,6,3499,0.05,19944.3
+ORD-50002,2026-04-29,North,Grocery,Toor Dal 1kg,Esha Shah,9,165,0,1485
+ORD-50003,2026-04-07,South,Stationery,Desk Organizer,Esha Shah,7,450,0.1,2835.0
+ORD-50004,2026-08-20,North,Home & Kitchen,LED Bulb Pack,Navya Reddy,1,399,0,399
+ORD-50005,2026-04-07,East,Home & Kitchen,Steel Bottle,Navya Reddy,8,349,0,2792
+ORD-50006,2026-05-08,North,Stationery,Notebook Pack (6),Esha Malhotra,6,240,0.15,1224.0
+ORD-50007,2026-04-24,East,Grocery,Atta 10kg,Navya Reddy,2,449,0,898
+ORD-50008,2026-01-07,North,Grocery,Cooking Oil 1L,Kiara Gupta,8,155,0,1240
+ORD-50009,2026-08-21,East,Stationery,Highlighters Set,Yuvraj Shah,16,199,0,3184
+ORD-50010,2026-06-28,South,Grocery,Cooking Oil 1L,Yuvraj Shah,8,155,0.05,1178.0
+ORD-50011,2026-01-30,West,Grocery,Basmati Rice 5kg,Kiara Gupta,3,649,0.05,1849.65
+ORD-50012,2026-06-13,North,Grocery,Toor Dal 1kg,Navya Reddy,18,165,0.1,2673.0
+ORD-50013,2026-08-10,North,Grocery,Toor Dal 1kg,Tejas Fernandes,17,165,0,2805
+ORD-50014,2026-04-20,East,Fashion,Silk Saree,Yuvraj Shah,14,3499,0,48986
+ORD-50015,2026-01-15,East,Fashion,Denim Jeans,Esha Jain,7,1299,0.05,8638.35
+ORD-50016,2026-09-16,West,Fashion,Cotton Kurta,Esha Jain,20,799,0,15980
+ORD-50017,2026-09-01,East,Electronics,USB-C Cable,Esha Jain,1,299,0,299
+ORD-50018,2026-07-14,South,Grocery,Toor Dal 1kg,Aditi Malhotra,15,165,0.15,2103.75
+ORD-50019,2026-06-11,East,Fashion,Silk Saree,Tejas Fernandes,8,3499,0,27992
+ORD-50020,2026-05-05,East,Electronics,Smart Watch,Esha Jain,8,2999,0.1,21592.8
+ORD-50021,2026-04-24,North,Grocery,Toor Dal 1kg,Aditi Malhotra,10,165,0.1,1485.0
+ORD-50022,2026-09-11,East,Electronics,Power Bank,Navya Reddy,6,1099,0.05,6264.3
+ORD-50023,2026-01-16,North,Electronics,Power Bank,Kiara Gupta,16,1099,0.1,15825.6
+ORD-50024,2026-07-05,East,Electronics,Power Bank,Esha Malhotra,18,1099,0.05,18792.9
+ORD-50025,2026-04-23,West,Home & Kitchen,Steel Bottle,Kiara Gupta,6,349,0.05,1989.3
+ORD-50026,2026-08-18,East,Home & Kitchen,Mixer Grinder,Yashika Rao,19,2599,0.05,46911.95
+ORD-50027,2026-05-10,West,Stationery,Gel Pens Box,Aditi Malhotra,17,120,0.05,1938.0
+ORD-50028,2026-01-10,East,Grocery,Toor Dal 1kg,Esha Jain,17,165,0.05,2664.75
+ORD-50029,2026-05-02,West,Home & Kitchen,Bedsheet Set,Esha Malhotra,4,899,0,3596
+ORD-50030,2026-06-14,North,Home & Kitchen,Bedsheet Set,Esha Malhotra,17,899,0.1,13754.7
+ORD-50031,2026-02-02,West,Home & Kitchen,Steel Bottle,Yashika Rao,12,349,0.1,3769.2
+ORD-50032,2026-03-30,South,Grocery,Toor Dal 1kg,Yashika Rao,13,165,0.05,2037.75
+ORD-50033,2026-04-08,East,Grocery,Cooking Oil 1L,Esha Jain,4,155,0.05,589.0
+ORD-50034,2026-07-29,West,Home & Kitchen,Mixer Grinder,Navya Reddy,5,2599,0,12995
+ORD-50035,2026-06-21,East,Home & Kitchen,Mixer Grinder,Tejas Fernandes,7,2599,0.15,15464.05
+ORD-50036,2026-05-06,South,Fashion,Denim Jeans,Tejas Fernandes,18,1299,0.1,21043.8
+ORD-50037,2026-08-01,North,Stationery,Notebook Pack (6),Yashika Rao,19,240,0,4560
+ORD-50038,2026-08-04,West,Fashion,Silk Saree,Navya Reddy,19,3499,0.15,56508.85
+ORD-50039,2026-08-11,West,Fashion,Backpack,Kiara Gupta,18,999,0.05,17082.9
+ORD-50040,2026-05-07,East,Electronics,USB-C Cable,Tejas Fernandes,1,299,0.05,284.05
+ORD-50041,2026-02-22,South,Stationery,Gel Pens Box,Esha Jain,9,120,0,1080
+ORD-50042,2026-03-01,East,Stationery,Gel Pens Box,Navya Reddy,18,120,0.1,1944.0
+ORD-50043,2026-06-10,East,Fashion,Sports Shoes,Esha Jain,1,1799,0.05,1709.05
+ORD-50044,2026-08-11,North,Grocery,Cooking Oil 1L,Arnav Patel,19,155,0.1,2650.5
+ORD-50045,2026-09-02,South,Stationery,Notebook Pack (6),Navya Reddy,10,240,0.1,2160.0
+ORD-50046,2026-04-08,North,Grocery,Atta 10kg,Aditi Malhotra,9,449,0.1,3636.9
+ORD-50047,2026-04-24,East,Grocery,Atta 10kg,Kiara Gupta,13,449,0.15,4961.45
+ORD-50048,2026-04-01,East,Home & Kitchen,Mixer Grinder,Esha Jain,17,2599,0,44183
+ORD-50049,2026-06-19,West,Fashion,Denim Jeans,Esha Shah,15,1299,0.05,18510.75
+ORD-50050,2026-08-08,North,Stationery,Desk Organizer,Esha Shah,12,450,0.05,5130.0
+ORD-50051,2026-08-24,South,Grocery,Atta 10kg,Navya Reddy,3,449,0.05,1279.65
+ORD-50052,2026-08-30,West,Fashion,Sports Shoes,Esha Shah,11,1799,0,19789
+ORD-50053,2026-05-26,South,Grocery,Atta 10kg,Aditi Malhotra,20,449,0,8980
+ORD-50054,2026-01-06,South,Fashion,Cotton Kurta,Yashika Rao,9,799,0.15,6112.35
+ORD-50055,2026-03-27,South,Electronics,Power Bank,Kiara Gupta,11,1099,0.1,10880.1
+ORD-50056,2026-06-23,North,Home & Kitchen,Pressure Cooker,Esha Jain,5,1399,0,6995
+ORD-50057,2026-02-13,North,Grocery,Toor Dal 1kg,Esha Jain,14,165,0,2310
+ORD-50058,2026-02-17,South,Fashion,Sports Shoes,Kiara Gupta,13,1799,0.1,21048.3
+ORD-50059,2026-05-10,West,Grocery,Toor Dal 1kg,Arnav Patel,1,165,0.1,148.5
+ORD-50060,2026-04-01,West,Home & Kitchen,Mixer Grinder,Arnav Patel,10,2599,0.15,22091.5
+ORD-50061,2026-08-01,North,Electronics,USB-C Cable,Navya Reddy,2,299,0,598
+ORD-50062,2026-02-01,East,Grocery,Tea 500g,Aditi Malhotra,4,285,0.05,1083.0
+ORD-50063,2026-02-11,West,Fashion,Silk Saree,Aditi Malhotra,7,3499,0,24493
+ORD-50064,2026-07-29,South,Fashion,Denim Jeans,Navya Reddy,17,1299,0.1,19874.7
+ORD-50065,2026-01-08,East,Home & Kitchen,Pressure Cooker,Esha Jain,1,1399,0.15,1189.15
+ORD-50066,2026-02-03,East,Home & Kitchen,Mixer Grinder,Esha Jain,13,2599,0,33787
+ORD-50067,2026-08-15,West,Electronics,Bluetooth Speaker,Tejas Fernandes,9,1499,0.15,11467.35
+ORD-50068,2026-04-30,East,Stationery,Highlighters Set,Arnav Patel,4,199,0.05,756.2
+ORD-50069,2026-01-31,South,Grocery,Toor Dal 1kg,Esha Shah,20,165,0.05,3135.0
+ORD-50070,2026-05-20,South,Fashion,Cotton Kurta,Aditi Malhotra,8,799,0.05,6072.4
+ORD-50071,2026-02-08,East,Fashion,Sports Shoes,Yuvraj Shah,2,1799,0.05,3418.1
+ORD-50072,2026-04-07,North,Home & Kitchen,Mixer Grinder,Yuvraj Shah,18,2599,0.1,42103.8
+ORD-50073,2026-06-01,North,Fashion,Sports Shoes,Kiara Gupta,5,1799,0.1,8095.5
+ORD-50074,2026-07-08,North,Home & Kitchen,Bedsheet Set,Arnav Patel,18,899,0.15,13754.7
+ORD-50075,2026-03-15,South,Home & Kitchen,LED Bulb Pack,Arnav Patel,6,399,0,2394
+ORD-50076,2026-04-04,East,Home & Kitchen,Mixer Grinder,Esha Shah,11,2599,0,28589
+ORD-50077,2026-03-11,North,Fashion,Cotton Kurta,Aditi Malhotra,19,799,0,15181
+ORD-50078,2026-08-22,West,Stationery,Desk Organizer,Esha Shah,4,450,0.1,1620.0
+ORD-50079,2026-01-20,South,Electronics,Smart Watch,Esha Shah,9,2999,0.15,22942.35
+ORD-50080,2026-08-14,South,Fashion,Silk Saree,Yashika Rao,6,3499,0.15,17844.9
+ORD-50081,2026-01-07,East,Stationery,Desk Organizer,Tejas Fernandes,10,450,0,4500
+ORD-50082,2026-09-07,North,Electronics,Wireless Earbuds,Kiara Gupta,6,1999,0.15,10194.9
+ORD-50083,2026-08-15,South,Electronics,Bluetooth Speaker,Aditi Malhotra,9,1499,0.15,11467.35
+ORD-50084,2026-09-11,West,Grocery,Tea 500g,Yashika Rao,9,285,0.1,2308.5
+ORD-50085,2026-04-11,East,Home & Kitchen,Steel Bottle,Esha Malhotra,6,349,0.15,1779.9
+ORD-50086,2026-04-15,South,Home & Kitchen,Mixer Grinder,Tejas Fernandes,14,2599,0.15,30928.1
+ORD-50087,2026-01-21,West,Stationery,Gel Pens Box,Navya Reddy,17,120,0.05,1938.0
+ORD-50088,2026-06-08,East,Home & Kitchen,Steel Bottle,Navya Reddy,17,349,0,5933
+ORD-50089,2026-06-08,North,Stationery,Gel Pens Box,Yuvraj Shah,17,120,0.15,1734.0
+ORD-50090,2026-03-15,South,Home & Kitchen,Steel Bottle,Esha Malhotra,10,349,0.05,3315.5
+ORD-50091,2026-03-16,North,Electronics,USB-C Cable,Esha Shah,2,299,0.1,538.2
+ORD-50092,2026-02-07,East,Electronics,Power Bank,Yuvraj Shah,10,1099,0.05,10440.5
+ORD-50093,2026-04-03,South,Home & Kitchen,Pressure Cooker,Aditi Malhotra,16,1399,0,22384
+ORD-50094,2026-07-18,North,Electronics,Power Bank,Arnav Patel,9,1099,0.05,9396.45
+ORD-50095,2026-01-30,East,Electronics,Bluetooth Speaker,Yashika Rao,3,1499,0,4497
+ORD-50096,2026-05-16,South,Electronics,Bluetooth Speaker,Arnav Patel,20,1499,0,29980
+ORD-50097,2026-04-11,North,Electronics,USB-C Cable,Tejas Fernandes,4,299,0,1196
+ORD-50098,2026-01-31,East,Electronics,Bluetooth Speaker,Esha Jain,1,1499,0.15,1274.15
+ORD-50099,2026-02-11,South,Home & Kitchen,LED Bulb Pack,Navya Reddy,1,399,0.15,339.15
+ORD-50100,2026-06-22,East,Stationery,Geometry Box,Aditi Malhotra,9,180,0.1,1458.0
+ORD-50101,2026-06-27,East,Grocery,Cooking Oil 1L,Esha Jain,20,155,0.15,2635.0
+ORD-50102,2026-05-28,West,Grocery,Atta 10kg,Tejas Fernandes,2,449,0,898
+ORD-50103,2026-06-07,East,Electronics,USB-C Cable,Esha Jain,12,299,0.05,3408.6
+ORD-50104,2026-06-13,South,Fashion,Backpack,Yuvraj Shah,9,999,0.15,7642.35
+ORD-50105,2026-02-27,East,Electronics,Wireless Earbuds,Esha Jain,7,1999,0.05,13293.35
+ORD-50106,2026-04-03,East,Electronics,Smart Watch,Esha Malhotra,17,2999,0,50983
+ORD-50107,2026-06-12,North,Electronics,Smart Watch,Esha Malhotra,17,2999,0,50983
+ORD-50108,2026-02-12,West,Home & Kitchen,Mixer Grinder,Arnav Patel,10,2599,0,25990
+ORD-50109,2026-04-22,South,Stationery,Notebook Pack (6),Esha Shah,11,240,0.05,2508.0
+ORD-50110,2026-06-18,North,Stationery,Notebook Pack (6),Tejas Fernandes,13,240,0.05,2964.0
+ORD-50111,2026-09-04,South,Grocery,Toor Dal 1kg,Arnav Patel,11,165,0.05,1724.25
+ORD-50112,2026-07-30,West,Home & Kitchen,Bedsheet Set,Tejas Fernandes,4,899,0.05,3416.2
+ORD-50113,2026-06-01,East,Stationery,Geometry Box,Arnav Patel,6,180,0,1080
+ORD-50114,2026-03-09,West,Grocery,Toor Dal 1kg,Yuvraj Shah,9,165,0,1485
+ORD-50115,2026-09-19,West,Fashion,Silk Saree,Kiara Gupta,15,3499,0,52485
+ORD-50116,2026-06-09,East,Grocery,Atta 10kg,Esha Malhotra,13,449,0.1,5253.3
+ORD-50117,2026-02-04,South,Electronics,USB-C Cable,Arnav Patel,18,299,0,5382
+ORD-50118,2026-08-16,West,Fashion,Denim Jeans,Kiara Gupta,13,1299,0.1,15198.3
+ORD-50119,2026-06-16,West,Electronics,Power Bank,Yashika Rao,12,1099,0,13188
+ORD-50120,2026-01-08,West,Home & Kitchen,Steel Bottle,Esha Jain,16,349,0,5584
+ORD-50121,2026-03-06,East,Electronics,USB-C Cable,Esha Shah,2,299,0,598
+ORD-50122,2026-08-16,West,Electronics,Wireless Earbuds,Navya Reddy,7,1999,0.1,12593.7
+ORD-50123,2026-04-25,West,Grocery,Basmati Rice 5kg,Yuvraj Shah,6,649,0,3894
+ORD-50124,2026-05-25,West,Electronics,Bluetooth Speaker,Aditi Malhotra,7,1499,0.05,9968.35
+ORD-50125,2026-03-05,East,Grocery,Basmati Rice 5kg,Kiara Gupta,4,649,0.15,2206.6
+ORD-50126,2026-03-27,North,Home & Kitchen,LED Bulb Pack,Esha Malhotra,1,399,0.1,359.1
+ORD-50127,2026-03-01,East,Electronics,Bluetooth Speaker,Yashika Rao,17,1499,0,25483
+ORD-50128,2026-03-23,West,Fashion,Backpack,Tejas Fernandes,14,999,0.05,13286.7
+ORD-50129,2026-02-10,East,Fashion,Sports Shoes,Esha Malhotra,18,1799,0.15,27524.7
+ORD-50130,2026-01-11,East,Home & Kitchen,LED Bulb Pack,Navya Reddy,11,399,0,4389
+ORD-50131,2026-05-12,South,Electronics,Power Bank,Esha Shah,13,1099,0.15,12143.95
+ORD-50132,2026-07-26,West,Fashion,Silk Saree,Esha Jain,14,3499,0.1,44087.4
+ORD-50133,2026-04-07,East,Fashion,Denim Jeans,Kiara Gupta,16,1299,0,20784
+ORD-50134,2026-06-21,South,Electronics,USB-C Cable,Navya Reddy,20,299,0.1,5382.0
+ORD-50135,2026-01-06,South,Home & Kitchen,Pressure Cooker,Aditi Malhotra,20,1399,0,27980
+ORD-50136,2026-09-02,West,Fashion,Denim Jeans,Tejas Fernandes,17,1299,0.1,19874.7
+ORD-50137,2026-02-14,North,Stationery,Geometry Box,Aditi Malhotra,2,180,0.15,306.0
+ORD-50138,2026-07-23,East,Electronics,Power Bank,Yashika Rao,8,1099,0.1,7912.8
+ORD-50139,2026-01-10,South,Stationery,Gel Pens Box,Kiara Gupta,8,120,0.15,816.0
+ORD-50140,2026-06-23,South,Home & Kitchen,Steel Bottle,Yashika Rao,12,349,0.15,3559.8
+ORD-50141,2026-01-01,North,Stationery,Gel Pens Box,Yuvraj Shah,18,120,0.05,2052.0
+ORD-50142,2026-05-28,West,Home & Kitchen,LED Bulb Pack,Esha Shah,5,399,0,1995
+ORD-50143,2026-04-07,South,Stationery,Highlighters Set,Navya Reddy,5,199,0,995
+ORD-50144,2026-08-06,South,Electronics,Bluetooth Speaker,Navya Reddy,5,1499,0.1,6745.5
+ORD-50145,2026-06-02,East,Home & Kitchen,LED Bulb Pack,Kiara Gupta,8,399,0,3192
+ORD-50146,2026-08-15,South,Home & Kitchen,LED Bulb Pack,Aditi Malhotra,15,399,0.15,5087.25
+ORD-50147,2026-01-08,East,Home & Kitchen,Pressure Cooker,Yashika Rao,6,1399,0.05,7974.3
+ORD-50148,2026-08-02,North,Electronics,Power Bank,Esha Shah,5,1099,0.15,4670.75
+ORD-50149,2026-06-28,South,Stationery,Gel Pens Box,Yuvraj Shah,1,120,0,120
+ORD-50150,2026-06-01,West,Stationery,Desk Organizer,Yashika Rao,3,450,0.1,1215.0
+ORD-50151,2026-06-26,East,Fashion,Sports Shoes,Yashika Rao,7,1799,0,12593
+ORD-50152,2026-07-12,West,Stationery,Gel Pens Box,Yashika Rao,13,120,0,1560
+ORD-50153,2026-02-09,North,Home & Kitchen,Bedsheet Set,Esha Shah,8,899,0.05,6832.4
+ORD-50154,2026-07-04,West,Fashion,Backpack,Esha Shah,16,999,0.05,15184.8
+ORD-50155,2026-06-11,East,Fashion,Sports Shoes,Esha Jain,3,1799,0,5397
+ORD-50156,2026-03-28,East,Stationery,Desk Organizer,Yuvraj Shah,19,450,0.1,7695.0
+ORD-50157,2026-09-10,West,Stationery,Notebook Pack (6),Yashika Rao,8,240,0.1,1728.0
+ORD-50158,2026-09-10,South,Stationery,Desk Organizer,Esha Malhotra,16,450,0.15,6120.0
+ORD-50159,2026-07-21,West,Grocery,Tea 500g,Yashika Rao,7,285,0,1995
+ORD-50160,2026-05-17,West,Grocery,Atta 10kg,Yashika Rao,13,449,0.15,4961.45
+ORD-50161,2026-06-09,North,Stationery,Highlighters Set,Tejas Fernandes,13,199,0.15,2198.95
+ORD-50162,2026-08-27,East,Fashion,Silk Saree,Esha Shah,18,3499,0.1,56683.8
+ORD-50163,2026-05-18,North,Home & Kitchen,LED Bulb Pack,Esha Shah,13,399,0.05,4927.65
+ORD-50164,2026-08-16,South,Fashion,Silk Saree,Esha Jain,19,3499,0.1,59832.9
+ORD-50165,2026-06-20,West,Grocery,Toor Dal 1kg,Tejas Fernandes,9,165,0.05,1410.75
+ORD-50166,2026-01-13,South,Stationery,Notebook Pack (6),Tejas Fernandes,6,240,0.05,1368.0
+ORD-50167,2026-09-12,South,Stationery,Desk Organizer,Kiara Gupta,10,450,0.05,4275.0
+ORD-50168,2026-09-03,West,Electronics,Bluetooth Speaker,Kiara Gupta,13,1499,0.15,16563.95
+ORD-50169,2026-07-09,North,Electronics,USB-C Cable,Esha Jain,4,299,0.05,1136.2
+ORD-50170,2026-06-26,East,Stationery,Highlighters Set,Navya Reddy,1,199,0,199
+ORD-50171,2026-09-07,North,Home & Kitchen,Steel Bottle,Tejas Fernandes,11,349,0,3839
+ORD-50172,2026-07-21,North,Home & Kitchen,Pressure Cooker,Arnav Patel,8,1399,0.05,10632.4
+ORD-50173,2026-07-31,South,Grocery,Atta 10kg,Esha Malhotra,10,449,0.05,4265.5
+ORD-50174,2026-08-13,West,Electronics,Smart Watch,Aditi Malhotra,18,2999,0.15,45884.7
+ORD-50175,2026-04-28,East,Grocery,Toor Dal 1kg,Esha Jain,18,165,0,2970
+ORD-50176,2026-03-29,North,Home & Kitchen,Bedsheet Set,Yashika Rao,12,899,0,10788
+ORD-50177,2026-04-06,East,Home & Kitchen,Bedsheet Set,Arnav Patel,3,899,0,2697
+ORD-50178,2026-03-01,East,Home & Kitchen,Mixer Grinder,Esha Jain,1,2599,0,2599
+ORD-50179,2026-04-04,East,Fashion,Cotton Kurta,Yuvraj Shah,14,799,0.15,9508.1
+ORD-50180,2026-06-10,East,Stationery,Desk Organizer,Yashika Rao,18,450,0.05,7695.0
+ORD-50181,2026-08-31,South,Fashion,Backpack,Esha Jain,2,999,0.15,1698.3
+ORD-50182,2026-01-09,North,Home & Kitchen,Pressure Cooker,Esha Malhotra,1,1399,0,1399
+ORD-50183,2026-06-01,East,Stationery,Notebook Pack (6),Kiara Gupta,7,240,0.15,1428.0
+ORD-50184,2026-03-12,North,Electronics,Bluetooth Speaker,Arnav Patel,20,1499,0.15,25483.0
+ORD-50185,2026-06-21,West,Home & Kitchen,Steel Bottle,Esha Jain,5,349,0,1745
+ORD-50186,2026-02-10,South,Home & Kitchen,LED Bulb Pack,Yashika Rao,13,399,0,5187
+ORD-50187,2026-05-28,East,Grocery,Cooking Oil 1L,Aditi Malhotra,8,155,0,1240
+ORD-50188,2026-08-20,West,Fashion,Sports Shoes,Kiara Gupta,6,1799,0,10794
+ORD-50189,2026-07-22,East,Home & Kitchen,Steel Bottle,Esha Shah,19,349,0,6631
+ORD-50190,2026-08-23,North,Home & Kitchen,Mixer Grinder,Esha Shah,15,2599,0.1,35086.5
+ORD-50191,2026-02-06,East,Home & Kitchen,Mixer Grinder,Yashika Rao,11,2599,0.15,24300.65
+ORD-50192,2026-05-19,East,Electronics,Wireless Earbuds,Kiara Gupta,2,1999,0.1,3598.2
+ORD-50193,2026-09-03,South,Stationery,Notebook Pack (6),Kiara Gupta,20,240,0.15,4080.0
+ORD-50194,2026-03-29,East,Stationery,Desk Organizer,Aditi Malhotra,17,450,0,7650
+ORD-50195,2026-05-14,South,Fashion,Sports Shoes,Esha Jain,11,1799,0.05,18799.55
+ORD-50196,2026-03-12,East,Grocery,Tea 500g,Aditi Malhotra,9,285,0.05,2436.75
+ORD-50197,2026-01-22,North,Fashion,Silk Saree,Esha Shah,9,3499,0.05,29916.45
+ORD-50198,2026-07-03,North,Fashion,Cotton Kurta,Arnav Patel,20,799,0.15,13583.0
+ORD-50199,2026-07-27,West,Home & Kitchen,Steel Bottle,Yashika Rao,9,349,0.05,2983.95
+ORD-50200,2026-07-31,East,Home & Kitchen,Bedsheet Set,Kiara Gupta,3,899,0.15,2292.45
+ORD-50201,2026-09-13,North,Stationery,Notebook Pack (6),Kiara Gupta,16,240,0,3840
+ORD-50202,2026-07-10,East,Home & Kitchen,Bedsheet Set,Arnav Patel,11,899,0,9889
+ORD-50203,2026-05-29,South,Electronics,Power Bank,Navya Reddy,10,1099,0,10990
+ORD-50204,2026-08-14,South,Fashion,Denim Jeans,Tejas Fernandes,2,1299,0,2598
+ORD-50205,2026-07-19,North,Stationery,Desk Organizer,Arnav Patel,1,450,0.05,427.5
+ORD-50206,2026-07-25,West,Home & Kitchen,Bedsheet Set,Aditi Malhotra,2,899,0,1798
+ORD-50207,2026-02-22,North,Fashion,Cotton Kurta,Navya Reddy,14,799,0,11186
+ORD-50208,2026-06-29,West,Grocery,Basmati Rice 5kg,Esha Shah,17,649,0.05,10481.35
+ORD-50209,2026-09-19,West,Fashion,Cotton Kurta,Navya Reddy,2,799,0.05,1518.1
+ORD-50210,2026-03-02,South,Grocery,Tea 500g,Aditi Malhotra,20,285,0,5700
+ORD-50211,2026-01-05,North,Home & Kitchen,Mixer Grinder,Esha Jain,17,2599,0,44183
+ORD-50212,2026-09-19,North,Electronics,Smart Watch,Kiara Gupta,5,2999,0,14995
+ORD-50213,2026-02-11,East,Stationery,Notebook Pack (6),Esha Malhotra,4,240,0,960
+ORD-50214,2026-03-12,South,Fashion,Backpack,Yashika Rao,12,999,0,11988
+ORD-50215,2026-01-25,South,Home & Kitchen,Mixer Grinder,Esha Shah,13,2599,0,33787
+ORD-50216,2026-07-09,East,Grocery,Cooking Oil 1L,Aditi Malhotra,16,155,0.05,2356.0
+ORD-50217,2026-02-25,West,Grocery,Atta 10kg,Yashika Rao,15,449,0,6735
+ORD-50218,2026-01-16,East,Fashion,Sports Shoes,Yuvraj Shah,20,1799,0,35980
+ORD-50219,2026-05-02,North,Fashion,Denim Jeans,Esha Jain,15,1299,0.15,16562.25
+ORD-50220,2026-09-19,West,Fashion,Denim Jeans,Tejas Fernandes,6,1299,0,7794
+ORD-50221,2026-01-16,West,Fashion,Cotton Kurta,Esha Jain,10,799,0.15,6791.5
+ORD-50222,2026-02-05,East,Home & Kitchen,Bedsheet Set,Tejas Fernandes,1,899,0.15,764.15
+ORD-50223,2026-07-27,North,Home & Kitchen,Pressure Cooker,Esha Malhotra,8,1399,0,11192
+ORD-50224,2026-09-03,South,Fashion,Backpack,Esha Malhotra,15,999,0,14985
+ORD-50225,2026-04-02,North,Fashion,Sports Shoes,Aditi Malhotra,16,1799,0,28784
+ORD-50226,2026-01-24,South,Grocery,Cooking Oil 1L,Esha Malhotra,8,155,0,1240
+ORD-50227,2026-09-18,West,Fashion,Denim Jeans,Esha Malhotra,19,1299,0,24681
+ORD-50228,2026-07-09,West,Electronics,Bluetooth Speaker,Yashika Rao,11,1499,0.1,14840.1
+ORD-50229,2026-08-25,West,Fashion,Sports Shoes,Kiara Gupta,6,1799,0.15,9174.9
+ORD-50230,2026-01-26,South,Fashion,Sports Shoes,Esha Jain,3,1799,0.1,4857.3
+ORD-50231,2026-07-30,South,Home & Kitchen,Steel Bottle,Navya Reddy,16,349,0.05,5304.8
+ORD-50232,2026-05-24,South,Electronics,Wireless Earbuds,Arnav Patel,1,1999,0,1999
+ORD-50233,2026-08-12,North,Home & Kitchen,Pressure Cooker,Tejas Fernandes,8,1399,0.15,9513.2
+ORD-50234,2026-06-10,East,Stationery,Desk Organizer,Esha Jain,17,450,0.15,6502.5
+ORD-50235,2026-05-14,West,Grocery,Basmati Rice 5kg,Esha Shah,7,649,0.1,4088.7
+ORD-50236,2026-07-09,South,Fashion,Silk Saree,Kiara Gupta,14,3499,0.15,41638.1
+ORD-50237,2026-06-26,South,Grocery,Tea 500g,Yuvraj Shah,8,285,0.05,2166.0
+ORD-50238,2026-05-15,South,Stationery,Gel Pens Box,Navya Reddy,16,120,0,1920
+ORD-50239,2026-07-02,West,Electronics,USB-C Cable,Arnav Patel,20,299,0.1,5382.0
+ORD-50240,2026-07-28,East,Home & Kitchen,LED Bulb Pack,Aditi Malhotra,1,399,0.1,359.1
+ORD-50241,2026-03-07,South,Stationery,Desk Organizer,Navya Reddy,20,450,0.1,8100.0
+ORD-50242,2026-06-18,South,Stationery,Desk Organizer,Esha Jain,9,450,0.1,3645.0
+ORD-50243,2026-01-28,East,Stationery,Notebook Pack (6),Esha Jain,8,240,0,1920
+ORD-50244,2026-03-11,South,Stationery,Highlighters Set,Aditi Malhotra,12,199,0,2388
+ORD-50245,2026-03-24,West,Electronics,Wireless Earbuds,Esha Malhotra,11,1999,0.15,18690.65
+ORD-50246,2026-03-04,South,Home & Kitchen,LED Bulb Pack,Arnav Patel,3,399,0.05,1137.15
+ORD-50247,2026-05-03,North,Electronics,USB-C Cable,Navya Reddy,4,299,0.05,1136.2
+ORD-50248,2026-05-12,South,Electronics,Wireless Earbuds,Esha Jain,2,1999,0,3998
+ORD-50249,2026-03-10,South,Grocery,Toor Dal 1kg,Navya Reddy,12,165,0.15,1683.0
+ORD-50250,2026-08-13,South,Grocery,Basmati Rice 5kg,Yuvraj Shah,13,649,0,8437
+ORD-50251,2026-02-27,West,Grocery,Atta 10kg,Navya Reddy,3,449,0,1347
+ORD-50252,2026-02-11,South,Electronics,Wireless Earbuds,Esha Shah,14,1999,0.1,25187.4
+ORD-50253,2026-09-03,East,Home & Kitchen,LED Bulb Pack,Esha Jain,20,399,0.15,6783.0
+ORD-50254,2026-02-04,West,Fashion,Denim Jeans,Esha Shah,13,1299,0.1,15198.3
+ORD-50255,2026-04-17,West,Fashion,Cotton Kurta,Arnav Patel,4,799,0.15,2716.6
+ORD-50256,2026-08-02,North,Electronics,Power Bank,Aditi Malhotra,19,1099,0.15,17748.85
+ORD-50257,2026-09-10,North,Electronics,Smart Watch,Yashika Rao,13,2999,0.05,37037.65
+ORD-50258,2026-07-11,North,Stationery,Desk Organizer,Kiara Gupta,6,450,0.05,2565.0
+ORD-50259,2026-04-16,South,Electronics,Wireless Earbuds,Tejas Fernandes,18,1999,0,35982
+ORD-50260,2026-09-14,West,Home & Kitchen,LED Bulb Pack,Esha Jain,6,399,0,2394
+ORD-50261,2026-04-12,East,Home & Kitchen,Steel Bottle,Esha Jain,19,349,0.15,5636.35
+ORD-50262,2026-07-20,North,Grocery,Cooking Oil 1L,Kiara Gupta,14,155,0.15,1844.5
+ORD-50263,2026-07-30,West,Stationery,Desk Organizer,Esha Jain,15,450,0,6750
+ORD-50264,2026-05-24,West,Fashion,Cotton Kurta,Kiara Gupta,13,799,0.15,8828.95
+ORD-50265,2026-03-31,North,Grocery,Toor Dal 1kg,Arnav Patel,6,165,0.15,841.5
+ORD-50266,2026-07-11,South,Stationery,Notebook Pack (6),Navya Reddy,8,240,0.1,1728.0
+ORD-50267,2026-06-10,East,Fashion,Silk Saree,Esha Shah,16,3499,0,55984
+ORD-50268,2026-09-06,East,Stationery,Geometry Box,Navya Reddy,13,180,0.15,1989.0
+ORD-50269,2026-07-29,North,Home & Kitchen,Steel Bottle,Yuvraj Shah,2,349,0.05,663.1
+ORD-50270,2026-09-04,North,Grocery,Toor Dal 1kg,Aditi Malhotra,11,165,0,1815
+ORD-50271,2026-01-24,East,Grocery,Tea 500g,Yashika Rao,3,285,0.05,812.25
+ORD-50272,2026-07-22,South,Home & Kitchen,Steel Bottle,Navya Reddy,13,349,0.05,4310.15
+ORD-50273,2026-03-31,East,Electronics,Bluetooth Speaker,Navya Reddy,9,1499,0.05,12816.45
+ORD-50274,2026-01-04,East,Stationery,Desk Organizer,Navya Reddy,14,450,0.05,5985.0
+ORD-50275,2026-03-10,North,Grocery,Toor Dal 1kg,Yuvraj Shah,13,165,0,2145
+ORD-50276,2026-05-11,West,Grocery,Toor Dal 1kg,Arnav Patel,6,165,0,990
+ORD-50277,2026-03-09,West,Home & Kitchen,LED Bulb Pack,Tejas Fernandes,15,399,0.05,5685.75
+ORD-50278,2026-08-15,North,Home & Kitchen,Bedsheet Set,Esha Malhotra,12,899,0.15,9169.8
+ORD-50279,2026-01-20,East,Fashion,Silk Saree,Navya Reddy,6,3499,0,20994
+ORD-50280,2026-05-19,West,Grocery,Atta 10kg,Kiara Gupta,4,449,0,1796
+ORD-50281,2026-07-26,East,Electronics,Wireless Earbuds,Esha Jain,6,1999,0.05,11394.3
+ORD-50282,2026-08-04,North,Electronics,USB-C Cable,Yashika Rao,4,299,0.1,1076.4
+ORD-50283,2026-07-18,North,Electronics,Bluetooth Speaker,Esha Malhotra,6,1499,0.1,8094.6
+ORD-50284,2026-07-29,North,Fashion,Denim Jeans,Arnav Patel,11,1299,0,14289
+ORD-50285,2026-01-07,North,Stationery,Geometry Box,Aditi Malhotra,13,180,0.1,2106.0
+ORD-50286,2026-01-26,West,Electronics,Bluetooth Speaker,Esha Jain,3,1499,0,4497
+ORD-50287,2026-03-09,West,Stationery,Gel Pens Box,Yuvraj Shah,8,120,0.05,912.0
+ORD-50288,2026-08-30,North,Fashion,Denim Jeans,Yuvraj Shah,5,1299,0,6495
+ORD-50289,2026-03-01,West,Stationery,Desk Organizer,Arnav Patel,3,450,0.05,1282.5
+ORD-50290,2026-09-15,North,Grocery,Atta 10kg,Esha Malhotra,17,449,0,7633
+ORD-50291,2026-04-03,East,Electronics,Smart Watch,Esha Malhotra,14,2999,0.05,39886.7
+ORD-50292,2026-01-03,East,Grocery,Tea 500g,Arnav Patel,20,285,0.1,5130.0
+ORD-50293,2026-04-01,West,Stationery,Highlighters Set,Esha Malhotra,17,199,0.15,2875.55
+ORD-50294,2026-06-14,East,Grocery,Cooking Oil 1L,Kiara Gupta,13,155,0,2015
+ORD-50295,2026-03-18,West,Stationery,Notebook Pack (6),Yashika Rao,1,240,0,240
+ORD-50296,2026-04-19,West,Electronics,Smart Watch,Navya Reddy,2,2999,0.15,5098.3
+ORD-50297,2026-02-26,East,Grocery,Tea 500g,Esha Jain,5,285,0.15,1211.25
+ORD-50298,2026-05-20,East,Grocery,Atta 10kg,Esha Malhotra,4,449,0.15,1526.6
+ORD-50299,2026-08-17,South,Electronics,Power Bank,Tejas Fernandes,11,1099,0,12089
+ORD-50300,2026-02-14,East,Grocery,Atta 10kg,Esha Shah,13,449,0.05,5545.15
+ORD-50301,2026-05-24,East,Grocery,Tea 500g,Navya Reddy,2,285,0.15,484.5
+ORD-50302,2026-06-27,East,Stationery,Highlighters Set,Arnav Patel,13,199,0.1,2328.3
+ORD-50303,2026-05-05,North,Grocery,Cooking Oil 1L,Esha Malhotra,2,155,0,310
+ORD-50304,2026-08-11,West,Grocery,Tea 500g,Tejas Fernandes,17,285,0.05,4602.75
+ORD-50305,2026-02-07,South,Fashion,Sports Shoes,Aditi Malhotra,5,1799,0.15,7645.75
+ORD-50306,2026-02-26,North,Home & Kitchen,Mixer Grinder,Tejas Fernandes,15,2599,0.05,37035.75
+ORD-50307,2026-09-16,North,Fashion,Sports Shoes,Navya Reddy,14,1799,0.1,22667.4
+ORD-50308,2026-04-03,East,Fashion,Cotton Kurta,Esha Jain,9,799,0.05,6831.45
+ORD-50309,2026-02-17,North,Stationery,Gel Pens Box,Arnav Patel,15,120,0.05,1710.0
+ORD-50310,2026-01-23,South,Home & Kitchen,Steel Bottle,Kiara Gupta,15,349,0,5235
+ORD-50311,2026-05-25,East,Grocery,Atta 10kg,Esha Shah,13,449,0.15,4961.45
+ORD-50312,2026-07-26,North,Grocery,Atta 10kg,Kiara Gupta,12,449,0.15,4579.8
+ORD-50313,2026-02-13,West,Electronics,Power Bank,Yuvraj Shah,7,1099,0.15,6539.05
+ORD-50314,2026-05-26,North,Electronics,Power Bank,Yashika Rao,15,1099,0,16485
+ORD-50315,2026-03-08,East,Electronics,Smart Watch,Kiara Gupta,10,2999,0.15,25491.5
+ORD-50316,2026-01-14,South,Stationery,Highlighters Set,Esha Jain,1,199,0,199
+ORD-50317,2026-05-16,North,Grocery,Toor Dal 1kg,Arnav Patel,20,165,0,3300
+ORD-50318,2026-03-16,North,Grocery,Atta 10kg,Esha Malhotra,19,449,0.05,8104.45
+ORD-50319,2026-03-01,East,Stationery,Highlighters Set,Arnav Patel,3,199,0.05,567.15
+ORD-50320,2026-02-04,South,Home & Kitchen,Mixer Grinder,Esha Malhotra,18,2599,0.1,42103.8
+ORD-50321,2026-02-08,South,Electronics,Smart Watch,Kiara Gupta,6,2999,0.15,15294.9
+ORD-50322,2026-05-29,West,Fashion,Sports Shoes,Aditi Malhotra,13,1799,0.15,19878.95
+ORD-50323,2026-02-19,East,Electronics,Smart Watch,Arnav Patel,12,2999,0.15,30589.8
+ORD-50324,2026-07-02,South,Grocery,Atta 10kg,Navya Reddy,5,449,0,2245
+ORD-50325,2026-05-16,South,Home & Kitchen,Steel Bottle,Tejas Fernandes,7,349,0,2443
+ORD-50326,2026-06-08,West,Fashion,Sports Shoes,Esha Malhotra,10,1799,0.05,17090.5
+ORD-50327,2026-01-25,East,Electronics,Power Bank,Yashika Rao,11,1099,0.1,10880.1
+ORD-50328,2026-05-23,South,Grocery,Basmati Rice 5kg,Navya Reddy,4,649,0.1,2336.4
+ORD-50329,2026-08-28,South,Stationery,Geometry Box,Esha Jain,20,180,0.05,3420.0
+ORD-50330,2026-08-22,West,Grocery,Toor Dal 1kg,Aditi Malhotra,3,165,0,495
+ORD-50331,2026-04-19,North,Electronics,Bluetooth Speaker,Arnav Patel,2,1499,0.1,2698.2
+ORD-50332,2026-04-19,South,Fashion,Cotton Kurta,Yashika Rao,18,799,0.1,12943.8
+ORD-50333,2026-06-08,West,Home & Kitchen,Mixer Grinder,Arnav Patel,10,2599,0.05,24690.5
+ORD-50334,2026-08-17,North,Home & Kitchen,LED Bulb Pack,Arnav Patel,18,399,0.15,6104.7
+ORD-50335,2026-02-12,East,Stationery,Gel Pens Box,Aditi Malhotra,7,120,0.1,756.0
+ORD-50336,2026-06-24,East,Grocery,Tea 500g,Kiara Gupta,11,285,0,3135
+ORD-50337,2026-03-14,East,Electronics,USB-C Cable,Esha Jain,7,299,0,2093
+ORD-50338,2026-05-10,West,Stationery,Gel Pens Box,Navya Reddy,1,120,0.1,108.0
+ORD-50339,2026-08-17,East,Electronics,Bluetooth Speaker,Esha Malhotra,15,1499,0.15,19112.25
+ORD-50340,2026-07-09,West,Stationery,Desk Organizer,Yuvraj Shah,10,450,0.05,4275.0
+ORD-50341,2026-05-07,North,Grocery,Cooking Oil 1L,Aditi Malhotra,11,155,0.15,1449.25
+ORD-50342,2026-04-29,West,Fashion,Denim Jeans,Yuvraj Shah,15,1299,0.1,17536.5
+ORD-50343,2026-08-07,South,Stationery,Geometry Box,Arnav Patel,7,180,0,1260
+ORD-50344,2026-04-04,North,Electronics,Power Bank,Yuvraj Shah,16,1099,0.1,15825.6
+ORD-50345,2026-05-18,East,Electronics,Smart Watch,Yuvraj Shah,8,2999,0,23992
+ORD-50346,2026-09-01,North,Home & Kitchen,Steel Bottle,Esha Jain,3,349,0.15,889.95
+ORD-50347,2026-03-10,East,Stationery,Highlighters Set,Esha Jain,7,199,0.15,1184.05
+ORD-50348,2026-05-31,North,Home & Kitchen,Steel Bottle,Kiara Gupta,8,349,0,2792
+ORD-50349,2026-04-26,West,Fashion,Silk Saree,Yuvraj Shah,3,3499,0,10497
+ORD-50350,2026-09-02,South,Fashion,Denim Jeans,Arnav Patel,2,1299,0.05,2468.1

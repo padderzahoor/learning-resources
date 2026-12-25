@@ -1,0 +1,501 @@
+﻿Order ID,Order Date,Region,City,Salesperson,Category,Product,Qty,Unit Price,Discount %,Amount,Payment Mode
+ORD-30001,2026-01-01,West,Pune,Pallavi Joshi,Electronics,Wireless Earbuds,9,1999,0.1,16191.9,UPI
+ORD-30002,2026-01-02,West,Pune,Mohit Sharma,Home & Kitchen,Mixer Grinder,6,2599,0,15594,Cash
+ORD-30003,2026-01-02,North,Lucknow,Mohit Sharma,Grocery,Basmati Rice 5kg,1,649,0,649,Cash
+ORD-30004,2026-01-02,West,Mumbai,Sanjay Gupta,Home & Kitchen,Pressure Cooker 5L,7,1399,0.15,8324.05,UPI
+ORD-30005,2026-01-03,North,Lucknow,Sanjay Gupta,Electronics,Wireless Earbuds,7,1999,0.15,11894.05,UPI
+ORD-30006,2026-01-03,South,Bengaluru,Deepika Rao,Fashion,Sports Shoes,2,1799,0.05,3418.1,UPI
+ORD-30007,2026-01-03,North,Delhi,Imran Qureshi,Stationery,Highlighters Set,8,199,0.15,1353.2,Credit Card
+ORD-30008,2026-01-04,South,Chennai,Swati Kulkarni,Electronics,Wireless Earbuds,9,1999,0.15,15292.35,Net Banking
+ORD-30009,2026-01-04,North,Delhi,Rekha Nair,Grocery,Atta 10kg,2,449,0,898,Wallet
+ORD-30010,2026-01-04,North,Lucknow,Imran Qureshi,Stationery,Geometry Box,3,180,0,540,Credit Card
+ORD-30011,2026-01-05,West,Mumbai,Sunita Devi,Fashion,Denim Jeans,8,1299,0,10392,UPI
+ORD-30012,2026-01-06,East,Kolkata,Imran Qureshi,Fashion,Backpack,3,999,0.15,2547.45,Debit Card
+ORD-30013,2026-01-06,South,Hyderabad,Rekha Nair,Grocery,Tea 500g,1,285,0.1,256.5,Wallet
+ORD-30014,2026-01-06,North,Delhi,Sanjay Gupta,Electronics,USB-C Cable,6,299,0.15,1524.9,Debit Card
+ORD-30015,2026-01-07,West,Mumbai,Sanjay Gupta,Home & Kitchen,Pressure Cooker 5L,7,1399,0.1,8813.7,UPI
+ORD-30016,2026-01-07,West,Mumbai,Imran Qureshi,Home & Kitchen,Pressure Cooker 5L,7,1399,0.2,7834.4,Net Banking
+ORD-30017,2026-01-08,West,Ahmedabad,Ashok Pandey,Fashion,Cotton Kurta,7,799,0.1,5033.7,Cash
+ORD-30018,2026-01-08,West,Ahmedabad,Rekha Nair,Fashion,Silk Saree,1,3499,0.1,3149.1,Net Banking
+ORD-30019,2026-01-08,North,Lucknow,Jyoti Singh,Fashion,Sports Shoes,3,1799,0.15,4587.45,Net Banking
+ORD-30020,2026-01-09,South,Bengaluru,Pallavi Joshi,Home & Kitchen,LED Bulb Pack (4),5,399,0.1,1795.5,Credit Card
+ORD-30021,2026-01-09,South,Hyderabad,Sunita Devi,Fashion,Cotton Kurta,8,799,0.2,5113.6,UPI
+ORD-30022,2026-01-11,South,Bengaluru,Swati Kulkarni,Fashion,Denim Jeans,2,1299,0.1,2338.2,Debit Card
+ORD-30023,2026-01-11,West,Mumbai,Sunita Devi,Home & Kitchen,Mixer Grinder,3,2599,0.2,6237.6,Debit Card
+ORD-30024,2026-01-12,South,Bengaluru,Deepika Rao,Fashion,Cotton Kurta,7,799,0.2,4474.4,Net Banking
+ORD-30025,2026-01-12,North,Jaipur,Imran Qureshi,Home & Kitchen,Pressure Cooker 5L,1,1399,0.1,1259.1,UPI
+ORD-30026,2026-01-14,North,Lucknow,Mohit Sharma,Fashion,Silk Saree,1,3499,0.15,2974.15,UPI
+ORD-30027,2026-01-14,North,Lucknow,Imran Qureshi,Stationery,Geometry Box,2,180,0.2,288.0,Credit Card
+ORD-30028,2026-01-14,West,Ahmedabad,Naveen Reddy,Electronics,Wireless Earbuds,7,1999,0.15,11894.05,UPI
+ORD-30029,2026-01-14,North,Jaipur,Imran Qureshi,Electronics,Smart Watch,2,2999,0.1,5398.2,Credit Card
+ORD-30030,2026-01-14,West,Mumbai,Imran Qureshi,Grocery,Toor Dal 1kg,6,165,0.05,940.5,UPI
+ORD-30031,2026-01-15,North,Delhi,Jyoti Singh,Fashion,Silk Saree,7,3499,0.15,20819.05,UPI
+ORD-30032,2026-01-15,South,Bengaluru,Swati Kulkarni,Electronics,Bluetooth Speaker,4,1499,0,5996,Debit Card
+ORD-30033,2026-01-16,North,Lucknow,Naveen Reddy,Home & Kitchen,Pressure Cooker 5L,4,1399,0,5596,UPI
+ORD-30034,2026-01-16,South,Chennai,Deepika Rao,Home & Kitchen,Pressure Cooker 5L,7,1399,0.2,7834.4,UPI
+ORD-30035,2026-01-17,South,Hyderabad,Sunita Devi,Home & Kitchen,Steel Water Bottle,4,349,0.05,1326.2,Credit Card
+ORD-30036,2026-01-17,West,Pune,Swati Kulkarni,Electronics,Power Bank 10000mAh,8,1099,0,8792,Cash
+ORD-30037,2026-01-18,West,Pune,Mohit Sharma,Grocery,Basmati Rice 5kg,4,649,0.2,2076.8,Credit Card
+ORD-30038,2026-01-18,South,Hyderabad,Swati Kulkarni,Fashion,Cotton Kurta,10,799,0.05,7590.5,UPI
+ORD-30039,2026-01-19,North,Lucknow,Sunita Devi,Fashion,Backpack,5,999,0.15,4245.75,UPI
+ORD-30040,2026-01-20,East,Kolkata,Rekha Nair,Electronics,Wireless Earbuds,5,1999,0.05,9495.25,UPI
+ORD-30041,2026-01-20,East,Kolkata,Sanjay Gupta,Electronics,Bluetooth Speaker,2,1499,0.1,2698.2,UPI
+ORD-30042,2026-01-20,West,Pune,Mohit Sharma,Electronics,Wireless Earbuds,4,1999,0.1,7196.4,UPI
+ORD-30043,2026-01-21,South,Chennai,Sunita Devi,Fashion,Cotton Kurta,2,799,0.05,1518.1,UPI
+ORD-30044,2026-01-22,North,Jaipur,Mohit Sharma,Stationery,Gel Pens Box,1,120,0.05,114.0,UPI
+ORD-30045,2026-01-22,South,Chennai,Imran Qureshi,Fashion,Cotton Kurta,10,799,0.05,7590.5,Credit Card
+ORD-30046,2026-01-22,East,Kolkata,Rakesh Kumar,Fashion,Cotton Kurta,5,799,0.1,3595.5,Cash
+ORD-30047,2026-01-23,North,Jaipur,Deepika Rao,Fashion,Silk Saree,2,3499,0,6998,Credit Card
+ORD-30048,2026-01-23,North,Delhi,Deepika Rao,Stationery,Geometry Box,2,180,0.05,342.0,Wallet
+ORD-30049,2026-01-24,North,Delhi,Deepika Rao,Grocery,Atta 10kg,8,449,0,3592,Net Banking
+ORD-30050,2026-01-24,West,Pune,Deepika Rao,Fashion,Sports Shoes,5,1799,0,8995,UPI
+ORD-30051,2026-01-24,South,Hyderabad,Rakesh Kumar,Stationery,Desk Organizer,6,450,0.1,2430.0,Credit Card
+ORD-30052,2026-01-25,West,Ahmedabad,Rakesh Kumar,Fashion,Denim Jeans,7,1299,0.05,8638.35,UPI
+ORD-30053,2026-01-26,South,Bengaluru,Sanjay Gupta,Home & Kitchen,Bedsheet Set,10,899,0.05,8540.5,UPI
+ORD-30054,2026-01-26,South,Chennai,Naveen Reddy,Stationery,Notebook Pack (6),1,240,0.2,192.0,Credit Card
+ORD-30055,2026-01-26,West,Pune,Naveen Reddy,Grocery,Basmati Rice 5kg,8,649,0.2,4153.6,Debit Card
+ORD-30056,2026-01-26,North,Lucknow,Swati Kulkarni,Grocery,Tea 500g,2,285,0.1,513.0,Credit Card
+ORD-30057,2026-01-26,West,Pune,Jyoti Singh,Stationery,Gel Pens Box,10,120,0.05,1140.0,Credit Card
+ORD-30058,2026-01-27,South,Chennai,Sunita Devi,Electronics,Bluetooth Speaker,3,1499,0.1,4047.3,Credit Card
+ORD-30059,2026-01-28,South,Bengaluru,Naveen Reddy,Stationery,Highlighters Set,9,199,0.05,1701.45,Cash
+ORD-30060,2026-01-28,South,Chennai,Swati Kulkarni,Stationery,Geometry Box,10,180,0.2,1440.0,Credit Card
+ORD-30061,2026-01-28,North,Delhi,Mohit Sharma,Fashion,Silk Saree,1,3499,0,3499,Cash
+ORD-30062,2026-01-29,West,Mumbai,Sunita Devi,Grocery,Atta 10kg,4,449,0.2,1436.8,UPI
+ORD-30063,2026-01-30,South,Hyderabad,Rekha Nair,Home & Kitchen,Bedsheet Set,9,899,0.1,7281.9,Debit Card
+ORD-30064,2026-01-30,South,Hyderabad,Rakesh Kumar,Grocery,Atta 10kg,1,449,0.05,426.55,UPI
+ORD-30065,2026-01-31,East,Kolkata,Imran Qureshi,Grocery,Cooking Oil 1L,1,155,0.2,124.0,Cash
+ORD-30066,2026-01-31,South,Hyderabad,Rekha Nair,Stationery,Desk Organizer,6,450,0.2,2160.0,UPI
+ORD-30067,2026-01-31,West,Mumbai,Pallavi Joshi,Fashion,Backpack,4,999,0.2,3196.8,UPI
+ORD-30068,2026-01-31,North,Delhi,Mohit Sharma,Grocery,Cooking Oil 1L,4,155,0.2,496.0,Debit Card
+ORD-30069,2026-02-01,South,Chennai,Imran Qureshi,Home & Kitchen,Mixer Grinder,4,2599,0.15,8836.6,UPI
+ORD-30070,2026-02-01,North,Jaipur,Rakesh Kumar,Fashion,Backpack,2,999,0.1,1798.2,Credit Card
+ORD-30071,2026-02-03,North,Lucknow,Mohit Sharma,Electronics,Wireless Earbuds,4,1999,0.05,7596.2,UPI
+ORD-30072,2026-02-03,East,Kolkata,Mohit Sharma,Home & Kitchen,Bedsheet Set,6,899,0.1,4854.6,UPI
+ORD-30073,2026-02-04,West,Mumbai,Mohit Sharma,Grocery,Basmati Rice 5kg,7,649,0.1,4088.7,Cash
+ORD-30074,2026-02-04,North,Jaipur,Rekha Nair,Fashion,Sports Shoes,2,1799,0.1,3238.2,UPI
+ORD-30075,2026-02-04,West,Pune,Ashok Pandey,Fashion,Sports Shoes,10,1799,0.15,15291.5,UPI
+ORD-30076,2026-02-04,West,Mumbai,Jyoti Singh,Electronics,Bluetooth Speaker,6,1499,0,8994,UPI
+ORD-30077,2026-02-06,North,Jaipur,Sanjay Gupta,Stationery,Gel Pens Box,9,120,0.05,1026.0,UPI
+ORD-30078,2026-02-06,West,Ahmedabad,Sanjay Gupta,Home & Kitchen,Steel Water Bottle,10,349,0,3490,Net Banking
+ORD-30079,2026-02-08,North,Jaipur,Ashok Pandey,Stationery,Geometry Box,6,180,0.15,918.0,Debit Card
+ORD-30080,2026-02-09,North,Jaipur,Jyoti Singh,Home & Kitchen,LED Bulb Pack (4),10,399,0.05,3790.5,UPI
+ORD-30081,2026-02-09,North,Delhi,Swati Kulkarni,Home & Kitchen,Bedsheet Set,5,899,0.2,3596.0,Cash
+ORD-30082,2026-02-09,West,Ahmedabad,Pallavi Joshi,Stationery,Highlighters Set,3,199,0.1,537.3,Debit Card
+ORD-30083,2026-02-10,North,Delhi,Rekha Nair,Electronics,Smart Watch,7,2999,0.2,16794.4,UPI
+ORD-30084,2026-02-10,South,Hyderabad,Rekha Nair,Stationery,Desk Organizer,4,450,0.2,1440.0,Cash
+ORD-30085,2026-02-10,West,Ahmedabad,Ashok Pandey,Grocery,Tea 500g,3,285,0.15,726.75,Cash
+ORD-30086,2026-02-11,North,Delhi,Imran Qureshi,Stationery,Notebook Pack (6),1,240,0.15,204.0,UPI
+ORD-30087,2026-02-12,North,Delhi,Swati Kulkarni,Grocery,Basmati Rice 5kg,4,649,0.1,2336.4,Net Banking
+ORD-30088,2026-02-12,South,Chennai,Sanjay Gupta,Grocery,Toor Dal 1kg,4,165,0,660,Net Banking
+ORD-30089,2026-02-13,South,Hyderabad,Naveen Reddy,Grocery,Atta 10kg,1,449,0,449,Debit Card
+ORD-30090,2026-02-13,North,Lucknow,Imran Qureshi,Fashion,Backpack,7,999,0,6993,UPI
+ORD-30091,2026-02-14,West,Ahmedabad,Deepika Rao,Fashion,Backpack,4,999,0.05,3796.2,Cash
+ORD-30092,2026-02-15,North,Lucknow,Imran Qureshi,Grocery,Basmati Rice 5kg,3,649,0.05,1849.65,UPI
+ORD-30093,2026-02-15,North,Lucknow,Naveen Reddy,Grocery,Basmati Rice 5kg,5,649,0.15,2758.25,Wallet
+ORD-30094,2026-02-15,North,Jaipur,Ashok Pandey,Electronics,Power Bank 10000mAh,1,1099,0.2,879.2,Debit Card
+ORD-30095,2026-02-17,North,Lucknow,Jyoti Singh,Grocery,Atta 10kg,10,449,0.15,3816.5,Wallet
+ORD-30096,2026-02-17,West,Mumbai,Rakesh Kumar,Grocery,Toor Dal 1kg,7,165,0.05,1097.25,UPI
+ORD-30097,2026-02-19,West,Ahmedabad,Swati Kulkarni,Home & Kitchen,Pressure Cooker 5L,5,1399,0,6995,Debit Card
+ORD-30098,2026-02-19,West,Ahmedabad,Jyoti Singh,Home & Kitchen,Steel Water Bottle,3,349,0,1047,Cash
+ORD-30099,2026-02-20,South,Bengaluru,Sanjay Gupta,Home & Kitchen,Steel Water Bottle,2,349,0,698,Debit Card
+ORD-30100,2026-02-20,West,Ahmedabad,Ashok Pandey,Home & Kitchen,Bedsheet Set,3,899,0.1,2427.3,UPI
+ORD-30101,2026-02-20,South,Hyderabad,Sunita Devi,Fashion,Sports Shoes,2,1799,0,3598,Wallet
+ORD-30102,2026-02-20,North,Delhi,Sunita Devi,Stationery,Highlighters Set,2,199,0.15,338.3,UPI
+ORD-30103,2026-02-20,South,Chennai,Rakesh Kumar,Electronics,Power Bank 10000mAh,8,1099,0.1,7912.8,Debit Card
+ORD-30104,2026-02-22,South,Chennai,Mohit Sharma,Home & Kitchen,Pressure Cooker 5L,5,1399,0.05,6645.25,Credit Card
+ORD-30105,2026-02-22,North,Delhi,Deepika Rao,Stationery,Highlighters Set,9,199,0.05,1701.45,Credit Card
+ORD-30106,2026-02-22,South,Chennai,Rakesh Kumar,Home & Kitchen,Steel Water Bottle,4,349,0.15,1186.6,Wallet
+ORD-30107,2026-02-25,South,Hyderabad,Pallavi Joshi,Stationery,Desk Organizer,9,450,0.1,3645.0,UPI
+ORD-30108,2026-02-25,North,Jaipur,Imran Qureshi,Electronics,Smart Watch,7,2999,0.15,17844.05,Cash
+ORD-30109,2026-02-25,North,Jaipur,Pallavi Joshi,Stationery,Desk Organizer,3,450,0.15,1147.5,Debit Card
+ORD-30110,2026-02-26,West,Pune,Sanjay Gupta,Stationery,Desk Organizer,8,450,0.2,2880.0,Debit Card
+ORD-30111,2026-02-27,West,Ahmedabad,Naveen Reddy,Stationery,Geometry Box,10,180,0.1,1620.0,Credit Card
+ORD-30112,2026-03-01,South,Chennai,Swati Kulkarni,Home & Kitchen,Pressure Cooker 5L,4,1399,0.1,5036.4,Wallet
+ORD-30113,2026-03-01,West,Mumbai,Rakesh Kumar,Stationery,Gel Pens Box,3,120,0.05,342.0,Cash
+ORD-30114,2026-03-02,North,Delhi,Swati Kulkarni,Fashion,Denim Jeans,3,1299,0,3897,UPI
+ORD-30115,2026-03-03,East,Kolkata,Imran Qureshi,Home & Kitchen,Steel Water Bottle,6,349,0,2094,UPI
+ORD-30116,2026-03-03,South,Chennai,Imran Qureshi,Electronics,Wireless Earbuds,10,1999,0.1,17991.0,UPI
+ORD-30117,2026-03-03,North,Lucknow,Sunita Devi,Fashion,Sports Shoes,7,1799,0.05,11963.35,Debit Card
+ORD-30118,2026-03-03,North,Jaipur,Pallavi Joshi,Grocery,Toor Dal 1kg,4,165,0.15,561.0,Wallet
+ORD-30119,2026-03-04,South,Hyderabad,Ashok Pandey,Home & Kitchen,Steel Water Bottle,8,349,0.15,2373.2,Cash
+ORD-30120,2026-03-04,East,Kolkata,Mohit Sharma,Electronics,Bluetooth Speaker,2,1499,0.15,2548.3,Cash
+ORD-30121,2026-03-04,North,Delhi,Naveen Reddy,Home & Kitchen,LED Bulb Pack (4),1,399,0,399,Wallet
+ORD-30122,2026-03-05,South,Hyderabad,Rakesh Kumar,Home & Kitchen,Steel Water Bottle,6,349,0.15,1779.9,Wallet
+ORD-30123,2026-03-05,North,Lucknow,Rakesh Kumar,Electronics,USB-C Cable,4,299,0.1,1076.4,UPI
+ORD-30124,2026-03-05,West,Pune,Sanjay Gupta,Stationery,Desk Organizer,2,450,0.05,855.0,Debit Card
+ORD-30125,2026-03-05,West,Ahmedabad,Deepika Rao,Electronics,USB-C Cable,8,299,0.1,2152.8,Debit Card
+ORD-30126,2026-03-06,East,Kolkata,Sanjay Gupta,Electronics,Bluetooth Speaker,1,1499,0.05,1424.05,Credit Card
+ORD-30127,2026-03-06,West,Mumbai,Ashok Pandey,Fashion,Denim Jeans,1,1299,0.2,1039.2,UPI
+ORD-30128,2026-03-06,North,Lucknow,Mohit Sharma,Stationery,Geometry Box,5,180,0,900,Debit Card
+ORD-30129,2026-03-07,South,Bengaluru,Pallavi Joshi,Fashion,Cotton Kurta,7,799,0.2,4474.4,Credit Card
+ORD-30130,2026-03-07,North,Jaipur,Pallavi Joshi,Grocery,Atta 10kg,6,449,0.05,2559.3,Cash
+ORD-30131,2026-03-07,West,Ahmedabad,Mohit Sharma,Electronics,Smart Watch,1,2999,0.2,2399.2,UPI
+ORD-30132,2026-03-07,West,Ahmedabad,Rekha Nair,Fashion,Backpack,1,999,0,999,Cash
+ORD-30133,2026-03-08,West,Pune,Imran Qureshi,Home & Kitchen,Mixer Grinder,5,2599,0,12995,Cash
+ORD-30134,2026-03-08,West,Mumbai,Deepika Rao,Home & Kitchen,LED Bulb Pack (4),7,399,0.1,2513.7,UPI
+ORD-30135,2026-03-08,West,Pune,Ashok Pandey,Electronics,Power Bank 10000mAh,5,1099,0.05,5220.25,UPI
+ORD-30136,2026-03-09,North,Jaipur,Naveen Reddy,Home & Kitchen,Bedsheet Set,3,899,0.2,2157.6,Credit Card
+ORD-30137,2026-03-09,West,Ahmedabad,Rakesh Kumar,Fashion,Silk Saree,8,3499,0,27992,UPI
+ORD-30138,2026-03-10,North,Jaipur,Rekha Nair,Home & Kitchen,Bedsheet Set,9,899,0,8091,Cash
+ORD-30139,2026-03-11,West,Mumbai,Mohit Sharma,Grocery,Atta 10kg,8,449,0.05,3412.4,Debit Card
+ORD-30140,2026-03-12,West,Ahmedabad,Naveen Reddy,Fashion,Sports Shoes,4,1799,0.1,6476.4,Net Banking
+ORD-30141,2026-03-12,South,Chennai,Sunita Devi,Grocery,Basmati Rice 5kg,3,649,0.05,1849.65,Cash
+ORD-30142,2026-03-12,North,Delhi,Ashok Pandey,Home & Kitchen,Bedsheet Set,6,899,0.05,5124.3,Debit Card
+ORD-30143,2026-03-13,North,Lucknow,Imran Qureshi,Grocery,Cooking Oil 1L,9,155,0.15,1185.75,Cash
+ORD-30144,2026-03-13,North,Lucknow,Sanjay Gupta,Electronics,Power Bank 10000mAh,6,1099,0.1,5934.6,Net Banking
+ORD-30145,2026-03-14,North,Lucknow,Deepika Rao,Home & Kitchen,LED Bulb Pack (4),6,399,0.15,2034.9,Debit Card
+ORD-30146,2026-03-14,South,Chennai,Mohit Sharma,Grocery,Cooking Oil 1L,10,155,0,1550,Wallet
+ORD-30147,2026-03-14,West,Pune,Pallavi Joshi,Home & Kitchen,Steel Water Bottle,2,349,0.2,558.4,Net Banking
+ORD-30148,2026-03-15,South,Bengaluru,Sanjay Gupta,Grocery,Cooking Oil 1L,7,155,0.15,922.25,Debit Card
+ORD-30149,2026-03-15,North,Jaipur,Sanjay Gupta,Grocery,Atta 10kg,10,449,0.2,3592.0,UPI
+ORD-30150,2026-03-15,South,Bengaluru,Swati Kulkarni,Home & Kitchen,Steel Water Bottle,7,349,0.2,1954.4,UPI
+ORD-30151,2026-03-16,West,Pune,Naveen Reddy,Electronics,Bluetooth Speaker,5,1499,0.2,5996.0,Cash
+ORD-30152,2026-03-17,South,Hyderabad,Sunita Devi,Home & Kitchen,Bedsheet Set,2,899,0.1,1618.2,UPI
+ORD-30153,2026-03-18,South,Chennai,Mohit Sharma,Home & Kitchen,Mixer Grinder,9,2599,0.15,19882.35,UPI
+ORD-30154,2026-03-18,East,Kolkata,Imran Qureshi,Grocery,Atta 10kg,4,449,0.1,1616.4,Credit Card
+ORD-30155,2026-03-18,South,Bengaluru,Ashok Pandey,Grocery,Basmati Rice 5kg,7,649,0.1,4088.7,UPI
+ORD-30156,2026-03-18,West,Pune,Ashok Pandey,Grocery,Tea 500g,3,285,0.15,726.75,Net Banking
+ORD-30157,2026-03-19,North,Jaipur,Imran Qureshi,Stationery,Geometry Box,3,180,0,540,UPI
+ORD-30158,2026-03-21,South,Hyderabad,Swati Kulkarni,Home & Kitchen,Steel Water Bottle,2,349,0.15,593.3,Cash
+ORD-30159,2026-03-21,South,Hyderabad,Naveen Reddy,Grocery,Atta 10kg,6,449,0.2,2155.2,UPI
+ORD-30160,2026-03-21,West,Pune,Mohit Sharma,Home & Kitchen,Steel Water Bottle,3,349,0.2,837.6,Credit Card
+ORD-30161,2026-03-22,South,Bengaluru,Swati Kulkarni,Stationery,Gel Pens Box,9,120,0,1080,UPI
+ORD-30162,2026-03-22,East,Kolkata,Rakesh Kumar,Electronics,Wireless Earbuds,5,1999,0.2,7996.0,Credit Card
+ORD-30163,2026-03-23,North,Delhi,Pallavi Joshi,Stationery,Highlighters Set,10,199,0,1990,Credit Card
+ORD-30164,2026-03-24,North,Jaipur,Jyoti Singh,Electronics,Wireless Earbuds,7,1999,0.1,12593.7,Debit Card
+ORD-30165,2026-03-24,North,Jaipur,Sanjay Gupta,Stationery,Notebook Pack (6),3,240,0.15,612.0,UPI
+ORD-30166,2026-03-24,South,Bengaluru,Imran Qureshi,Stationery,Desk Organizer,1,450,0.1,405.0,Credit Card
+ORD-30167,2026-03-25,South,Hyderabad,Naveen Reddy,Fashion,Sports Shoes,6,1799,0.2,8635.2,Net Banking
+ORD-30168,2026-03-28,North,Jaipur,Ashok Pandey,Fashion,Sports Shoes,3,1799,0.1,4857.3,Credit Card
+ORD-30169,2026-03-28,West,Mumbai,Imran Qureshi,Home & Kitchen,LED Bulb Pack (4),3,399,0.05,1137.15,Debit Card
+ORD-30170,2026-03-28,West,Ahmedabad,Jyoti Singh,Home & Kitchen,Mixer Grinder,4,2599,0.15,8836.6,Credit Card
+ORD-30171,2026-03-28,West,Ahmedabad,Rekha Nair,Grocery,Tea 500g,6,285,0.2,1368.0,Credit Card
+ORD-30172,2026-03-28,South,Bengaluru,Swati Kulkarni,Grocery,Toor Dal 1kg,9,165,0,1485,UPI
+ORD-30173,2026-03-30,East,Kolkata,Sanjay Gupta,Electronics,Bluetooth Speaker,9,1499,0.15,11467.35,Net Banking
+ORD-30174,2026-04-01,North,Jaipur,Sanjay Gupta,Stationery,Gel Pens Box,3,120,0.05,342.0,UPI
+ORD-30175,2026-04-02,South,Hyderabad,Pallavi Joshi,Electronics,Power Bank 10000mAh,9,1099,0.1,8901.9,UPI
+ORD-30176,2026-04-02,South,Hyderabad,Deepika Rao,Stationery,Notebook Pack (6),9,240,0.1,1944.0,UPI
+ORD-30177,2026-04-02,North,Jaipur,Rakesh Kumar,Home & Kitchen,Mixer Grinder,3,2599,0.1,7017.3,Credit Card
+ORD-30178,2026-04-02,South,Hyderabad,Swati Kulkarni,Home & Kitchen,LED Bulb Pack (4),7,399,0,2793,UPI
+ORD-30179,2026-04-03,South,Bengaluru,Rakesh Kumar,Electronics,Bluetooth Speaker,6,1499,0.15,7644.9,Credit Card
+ORD-30180,2026-04-04,West,Pune,Deepika Rao,Fashion,Backpack,7,999,0.05,6643.35,Credit Card
+ORD-30181,2026-04-04,West,Ahmedabad,Sanjay Gupta,Electronics,Power Bank 10000mAh,8,1099,0.15,7473.2,UPI
+ORD-30182,2026-04-05,South,Bengaluru,Imran Qureshi,Grocery,Toor Dal 1kg,3,165,0.05,470.25,Debit Card
+ORD-30183,2026-04-06,West,Pune,Deepika Rao,Grocery,Basmati Rice 5kg,5,649,0.15,2758.25,Net Banking
+ORD-30184,2026-04-06,South,Hyderabad,Imran Qureshi,Grocery,Cooking Oil 1L,6,155,0.15,790.5,UPI
+ORD-30185,2026-04-07,North,Jaipur,Ashok Pandey,Electronics,Power Bank 10000mAh,5,1099,0.15,4670.75,Net Banking
+ORD-30186,2026-04-07,North,Jaipur,Sanjay Gupta,Electronics,Power Bank 10000mAh,7,1099,0.1,6923.7,UPI
+ORD-30187,2026-04-07,East,Kolkata,Ashok Pandey,Grocery,Basmati Rice 5kg,9,649,0.15,4964.85,UPI
+ORD-30188,2026-04-07,North,Delhi,Mohit Sharma,Stationery,Geometry Box,8,180,0.1,1296.0,Debit Card
+ORD-30189,2026-04-07,South,Bengaluru,Imran Qureshi,Home & Kitchen,LED Bulb Pack (4),6,399,0.2,1915.2,UPI
+ORD-30190,2026-04-08,South,Bengaluru,Deepika Rao,Fashion,Backpack,1,999,0.15,849.15,Net Banking
+ORD-30191,2026-04-09,West,Pune,Swati Kulkarni,Home & Kitchen,Pressure Cooker 5L,2,1399,0.2,2238.4,UPI
+ORD-30192,2026-04-09,West,Mumbai,Sanjay Gupta,Home & Kitchen,Steel Water Bottle,8,349,0.05,2652.4,Wallet
+ORD-30193,2026-04-09,North,Jaipur,Ashok Pandey,Fashion,Cotton Kurta,4,799,0,3196,Cash
+ORD-30194,2026-04-10,South,Hyderabad,Ashok Pandey,Stationery,Desk Organizer,6,450,0,2700,UPI
+ORD-30195,2026-04-10,West,Pune,Pallavi Joshi,Stationery,Gel Pens Box,3,120,0.05,342.0,UPI
+ORD-30196,2026-04-11,West,Mumbai,Imran Qureshi,Home & Kitchen,LED Bulb Pack (4),10,399,0.2,3192.0,Debit Card
+ORD-30197,2026-04-11,West,Ahmedabad,Swati Kulkarni,Stationery,Notebook Pack (6),2,240,0.05,456.0,UPI
+ORD-30198,2026-04-12,West,Mumbai,Rekha Nair,Fashion,Silk Saree,6,3499,0.1,18894.6,UPI
+ORD-30199,2026-04-13,West,Mumbai,Rakesh Kumar,Grocery,Cooking Oil 1L,2,155,0.2,248.0,UPI
+ORD-30200,2026-04-14,East,Kolkata,Ashok Pandey,Electronics,Wireless Earbuds,6,1999,0.15,10194.9,Debit Card
+ORD-30201,2026-04-14,North,Jaipur,Rakesh Kumar,Grocery,Tea 500g,3,285,0,855,Credit Card
+ORD-30202,2026-04-15,North,Jaipur,Mohit Sharma,Stationery,Notebook Pack (6),9,240,0.1,1944.0,UPI
+ORD-30203,2026-04-15,South,Hyderabad,Mohit Sharma,Home & Kitchen,Pressure Cooker 5L,10,1399,0.1,12591.0,Net Banking
+ORD-30204,2026-04-16,East,Kolkata,Naveen Reddy,Stationery,Highlighters Set,3,199,0.05,567.15,UPI
+ORD-30205,2026-04-16,South,Hyderabad,Ashok Pandey,Electronics,Smart Watch,6,2999,0.1,16194.6,UPI
+ORD-30206,2026-04-16,West,Ahmedabad,Sanjay Gupta,Grocery,Toor Dal 1kg,4,165,0.1,594.0,Cash
+ORD-30207,2026-04-16,West,Pune,Deepika Rao,Electronics,USB-C Cable,9,299,0.2,2152.8,Debit Card
+ORD-30208,2026-04-17,West,Pune,Jyoti Singh,Home & Kitchen,Bedsheet Set,6,899,0.1,4854.6,UPI
+ORD-30209,2026-04-17,South,Bengaluru,Jyoti Singh,Electronics,Wireless Earbuds,9,1999,0.2,14392.8,Wallet
+ORD-30210,2026-04-18,East,Kolkata,Rakesh Kumar,Fashion,Silk Saree,8,3499,0.15,23793.2,UPI
+ORD-30211,2026-04-18,East,Kolkata,Naveen Reddy,Electronics,Wireless Earbuds,8,1999,0.05,15192.4,Cash
+ORD-30212,2026-04-20,North,Jaipur,Deepika Rao,Fashion,Backpack,7,999,0,6993,UPI
+ORD-30213,2026-04-21,West,Ahmedabad,Deepika Rao,Stationery,Notebook Pack (6),7,240,0,1680,UPI
+ORD-30214,2026-04-22,West,Pune,Rekha Nair,Home & Kitchen,Bedsheet Set,5,899,0.15,3820.75,Debit Card
+ORD-30215,2026-04-24,South,Hyderabad,Sunita Devi,Fashion,Denim Jeans,8,1299,0.15,8833.2,Cash
+ORD-30216,2026-04-25,North,Jaipur,Sanjay Gupta,Home & Kitchen,Steel Water Bottle,6,349,0.05,1989.3,Cash
+ORD-30217,2026-04-25,South,Bengaluru,Rekha Nair,Fashion,Silk Saree,10,3499,0.2,27992.0,UPI
+ORD-30218,2026-04-25,South,Bengaluru,Rakesh Kumar,Fashion,Denim Jeans,8,1299,0,10392,Debit Card
+ORD-30219,2026-04-25,North,Delhi,Swati Kulkarni,Fashion,Silk Saree,5,3499,0,17495,Cash
+ORD-30220,2026-04-25,West,Mumbai,Ashok Pandey,Stationery,Desk Organizer,3,450,0.2,1080.0,UPI
+ORD-30221,2026-04-26,West,Pune,Rekha Nair,Home & Kitchen,LED Bulb Pack (4),8,399,0.05,3032.4,UPI
+ORD-30222,2026-04-27,North,Delhi,Deepika Rao,Stationery,Highlighters Set,10,199,0.05,1890.5,Net Banking
+ORD-30223,2026-04-27,South,Hyderabad,Imran Qureshi,Electronics,Smart Watch,8,2999,0.15,20393.2,UPI
+ORD-30224,2026-04-27,West,Pune,Sunita Devi,Electronics,Power Bank 10000mAh,4,1099,0.15,3736.6,Credit Card
+ORD-30225,2026-04-28,West,Mumbai,Jyoti Singh,Fashion,Denim Jeans,1,1299,0,1299,Debit Card
+ORD-30226,2026-04-28,North,Delhi,Sanjay Gupta,Electronics,Bluetooth Speaker,9,1499,0.05,12816.45,Debit Card
+ORD-30227,2026-04-28,North,Jaipur,Rekha Nair,Grocery,Basmati Rice 5kg,5,649,0.05,3082.75,UPI
+ORD-30228,2026-04-29,South,Bengaluru,Deepika Rao,Grocery,Basmati Rice 5kg,6,649,0.2,3115.2,Debit Card
+ORD-30229,2026-04-29,West,Ahmedabad,Swati Kulkarni,Electronics,Bluetooth Speaker,9,1499,0.15,11467.35,Debit Card
+ORD-30230,2026-04-29,North,Jaipur,Imran Qureshi,Grocery,Toor Dal 1kg,9,165,0.05,1410.75,Debit Card
+ORD-30231,2026-04-30,East,Kolkata,Pallavi Joshi,Home & Kitchen,Steel Water Bottle,10,349,0.2,2792.0,Cash
+ORD-30232,2026-04-30,North,Lucknow,Rekha Nair,Fashion,Backpack,5,999,0.1,4495.5,Net Banking
+ORD-30233,2026-05-01,East,Kolkata,Rekha Nair,Electronics,Wireless Earbuds,10,1999,0,19990,Credit Card
+ORD-30234,2026-05-01,North,Delhi,Ashok Pandey,Fashion,Backpack,9,999,0.2,7192.8,Credit Card
+ORD-30235,2026-05-03,South,Bengaluru,Jyoti Singh,Electronics,Wireless Earbuds,9,1999,0.05,17091.45,Net Banking
+ORD-30236,2026-05-04,West,Mumbai,Imran Qureshi,Grocery,Basmati Rice 5kg,8,649,0.2,4153.6,Cash
+ORD-30237,2026-05-05,North,Delhi,Pallavi Joshi,Grocery,Basmati Rice 5kg,10,649,0,6490,Wallet
+ORD-30238,2026-05-06,East,Kolkata,Rakesh Kumar,Fashion,Sports Shoes,1,1799,0.1,1619.1,UPI
+ORD-30239,2026-05-06,East,Kolkata,Jyoti Singh,Grocery,Cooking Oil 1L,10,155,0,1550,UPI
+ORD-30240,2026-05-07,West,Ahmedabad,Sunita Devi,Electronics,Wireless Earbuds,10,1999,0.15,16991.5,Credit Card
+ORD-30241,2026-05-07,North,Lucknow,Swati Kulkarni,Electronics,Wireless Earbuds,5,1999,0.05,9495.25,UPI
+ORD-30242,2026-05-08,North,Jaipur,Rekha Nair,Home & Kitchen,Bedsheet Set,2,899,0.1,1618.2,Credit Card
+ORD-30243,2026-05-08,South,Bengaluru,Mohit Sharma,Electronics,USB-C Cable,4,299,0.2,956.8,Credit Card
+ORD-30244,2026-05-08,North,Lucknow,Pallavi Joshi,Home & Kitchen,Pressure Cooker 5L,5,1399,0,6995,Net Banking
+ORD-30245,2026-05-09,South,Bengaluru,Sunita Devi,Electronics,Smart Watch,7,2999,0.15,17844.05,Cash
+ORD-30246,2026-05-09,South,Hyderabad,Jyoti Singh,Home & Kitchen,Pressure Cooker 5L,5,1399,0.05,6645.25,Wallet
+ORD-30247,2026-05-09,North,Lucknow,Mohit Sharma,Fashion,Cotton Kurta,8,799,0.05,6072.4,UPI
+ORD-30248,2026-05-09,South,Chennai,Swati Kulkarni,Electronics,Power Bank 10000mAh,9,1099,0.2,7912.8,Debit Card
+ORD-30249,2026-05-10,South,Hyderabad,Naveen Reddy,Home & Kitchen,Mixer Grinder,6,2599,0,15594,Credit Card
+ORD-30250,2026-05-10,North,Lucknow,Sunita Devi,Fashion,Silk Saree,4,3499,0.15,11896.6,Cash
+ORD-30251,2026-05-10,South,Hyderabad,Rekha Nair,Grocery,Cooking Oil 1L,6,155,0.15,790.5,UPI
+ORD-30252,2026-05-11,West,Mumbai,Imran Qureshi,Electronics,Wireless Earbuds,4,1999,0.2,6396.8,Credit Card
+ORD-30253,2026-05-11,North,Jaipur,Rakesh Kumar,Stationery,Geometry Box,5,180,0.2,720.0,UPI
+ORD-30254,2026-05-13,North,Lucknow,Mohit Sharma,Fashion,Sports Shoes,6,1799,0.1,9714.6,Cash
+ORD-30255,2026-05-14,West,Mumbai,Sanjay Gupta,Home & Kitchen,Mixer Grinder,5,2599,0.05,12345.25,UPI
+ORD-30256,2026-05-15,East,Kolkata,Imran Qureshi,Electronics,Smart Watch,9,2999,0,26991,UPI
+ORD-30257,2026-05-15,South,Chennai,Swati Kulkarni,Electronics,Smart Watch,1,2999,0.1,2699.1,Credit Card
+ORD-30258,2026-05-16,North,Delhi,Jyoti Singh,Stationery,Highlighters Set,9,199,0.05,1701.45,Credit Card
+ORD-30259,2026-05-17,North,Jaipur,Deepika Rao,Stationery,Geometry Box,9,180,0.2,1296.0,Cash
+ORD-30260,2026-05-18,North,Lucknow,Rakesh Kumar,Electronics,Wireless Earbuds,9,1999,0.15,15292.35,UPI
+ORD-30261,2026-05-18,North,Delhi,Swati Kulkarni,Stationery,Geometry Box,1,180,0.05,171.0,UPI
+ORD-30262,2026-05-19,South,Bengaluru,Rekha Nair,Fashion,Sports Shoes,3,1799,0.2,4317.6,UPI
+ORD-30263,2026-05-20,North,Delhi,Sanjay Gupta,Home & Kitchen,Pressure Cooker 5L,2,1399,0,2798,Cash
+ORD-30264,2026-05-20,West,Ahmedabad,Ashok Pandey,Home & Kitchen,LED Bulb Pack (4),1,399,0.05,379.05,Wallet
+ORD-30265,2026-05-21,North,Delhi,Sunita Devi,Home & Kitchen,Steel Water Bottle,2,349,0.05,663.1,Debit Card
+ORD-30266,2026-05-21,South,Bengaluru,Mohit Sharma,Stationery,Notebook Pack (6),2,240,0,480,Debit Card
+ORD-30267,2026-05-22,West,Mumbai,Imran Qureshi,Fashion,Sports Shoes,10,1799,0.2,14392.0,UPI
+ORD-30268,2026-05-23,West,Mumbai,Sunita Devi,Electronics,Smart Watch,9,2999,0.15,22942.35,Net Banking
+ORD-30269,2026-05-23,West,Pune,Jyoti Singh,Electronics,Wireless Earbuds,9,1999,0.2,14392.8,UPI
+ORD-30270,2026-05-24,South,Bengaluru,Jyoti Singh,Home & Kitchen,Steel Water Bottle,7,349,0.05,2320.85,Credit Card
+ORD-30271,2026-05-25,North,Lucknow,Rekha Nair,Fashion,Cotton Kurta,8,799,0,6392,Credit Card
+ORD-30272,2026-05-25,West,Pune,Rakesh Kumar,Electronics,Power Bank 10000mAh,9,1099,0.15,8407.35,UPI
+ORD-30273,2026-05-25,North,Lucknow,Rekha Nair,Electronics,Smart Watch,4,2999,0.05,11396.2,Cash
+ORD-30274,2026-05-26,West,Mumbai,Ashok Pandey,Stationery,Geometry Box,3,180,0.15,459.0,Cash
+ORD-30275,2026-05-26,West,Ahmedabad,Rekha Nair,Electronics,Smart Watch,5,2999,0.2,11996.0,Credit Card
+ORD-30276,2026-05-28,North,Lucknow,Deepika Rao,Grocery,Toor Dal 1kg,3,165,0.2,396.0,UPI
+ORD-30277,2026-05-29,South,Bengaluru,Jyoti Singh,Grocery,Tea 500g,2,285,0,570,Cash
+ORD-30278,2026-05-29,North,Lucknow,Naveen Reddy,Stationery,Desk Organizer,10,450,0.2,3600.0,Credit Card
+ORD-30279,2026-05-30,West,Ahmedabad,Sanjay Gupta,Home & Kitchen,Mixer Grinder,10,2599,0.05,24690.5,UPI
+ORD-30280,2026-05-30,South,Hyderabad,Rakesh Kumar,Fashion,Denim Jeans,4,1299,0.1,4676.4,UPI
+ORD-30281,2026-05-31,South,Bengaluru,Rekha Nair,Home & Kitchen,Steel Water Bottle,6,349,0.1,1884.6,UPI
+ORD-30282,2026-05-31,West,Pune,Rekha Nair,Stationery,Notebook Pack (6),7,240,0.05,1596.0,Cash
+ORD-30283,2026-06-01,West,Pune,Ashok Pandey,Stationery,Desk Organizer,3,450,0.05,1282.5,Cash
+ORD-30284,2026-06-01,South,Hyderabad,Imran Qureshi,Home & Kitchen,Bedsheet Set,10,899,0.15,7641.5,UPI
+ORD-30285,2026-06-02,East,Kolkata,Naveen Reddy,Stationery,Desk Organizer,10,450,0.15,3825.0,Credit Card
+ORD-30286,2026-06-03,East,Kolkata,Jyoti Singh,Grocery,Toor Dal 1kg,2,165,0.15,280.5,UPI
+ORD-30287,2026-06-03,North,Jaipur,Ashok Pandey,Stationery,Gel Pens Box,6,120,0.05,684.0,Debit Card
+ORD-30288,2026-06-04,North,Lucknow,Mohit Sharma,Fashion,Cotton Kurta,3,799,0.1,2157.3,UPI
+ORD-30289,2026-06-04,North,Jaipur,Swati Kulkarni,Home & Kitchen,Steel Water Bottle,1,349,0,349,UPI
+ORD-30290,2026-06-05,North,Jaipur,Mohit Sharma,Home & Kitchen,Bedsheet Set,3,899,0.15,2292.45,Net Banking
+ORD-30291,2026-06-06,South,Chennai,Rakesh Kumar,Home & Kitchen,Steel Water Bottle,1,349,0.05,331.55,Cash
+ORD-30292,2026-06-06,South,Bengaluru,Rakesh Kumar,Stationery,Notebook Pack (6),1,240,0.15,204.0,UPI
+ORD-30293,2026-06-06,South,Chennai,Imran Qureshi,Home & Kitchen,Steel Water Bottle,10,349,0.15,2966.5,UPI
+ORD-30294,2026-06-07,North,Lucknow,Rakesh Kumar,Electronics,Smart Watch,2,2999,0.1,5398.2,Cash
+ORD-30295,2026-06-07,North,Delhi,Naveen Reddy,Fashion,Silk Saree,5,3499,0.15,14870.75,Wallet
+ORD-30296,2026-06-07,North,Jaipur,Swati Kulkarni,Grocery,Toor Dal 1kg,2,165,0.05,313.5,UPI
+ORD-30297,2026-06-08,North,Delhi,Imran Qureshi,Electronics,Power Bank 10000mAh,6,1099,0.15,5604.9,Debit Card
+ORD-30298,2026-06-08,West,Mumbai,Pallavi Joshi,Stationery,Highlighters Set,5,199,0.05,945.25,Credit Card
+ORD-30299,2026-06-09,West,Mumbai,Pallavi Joshi,Grocery,Basmati Rice 5kg,5,649,0,3245,UPI
+ORD-30300,2026-06-10,East,Kolkata,Sunita Devi,Stationery,Highlighters Set,9,199,0.1,1611.9,Debit Card
+ORD-30301,2026-06-10,South,Chennai,Imran Qureshi,Home & Kitchen,Bedsheet Set,6,899,0,5394,Wallet
+ORD-30302,2026-06-12,North,Lucknow,Naveen Reddy,Grocery,Basmati Rice 5kg,4,649,0.1,2336.4,UPI
+ORD-30303,2026-06-13,South,Hyderabad,Mohit Sharma,Stationery,Notebook Pack (6),4,240,0.05,912.0,Credit Card
+ORD-30304,2026-06-13,North,Lucknow,Swati Kulkarni,Stationery,Gel Pens Box,4,120,0.2,384.0,Credit Card
+ORD-30305,2026-06-13,West,Ahmedabad,Naveen Reddy,Electronics,Power Bank 10000mAh,9,1099,0.15,8407.35,UPI
+ORD-30306,2026-06-14,South,Bengaluru,Imran Qureshi,Grocery,Basmati Rice 5kg,1,649,0.05,616.55,Net Banking
+ORD-30307,2026-06-15,West,Mumbai,Deepika Rao,Electronics,Wireless Earbuds,8,1999,0.05,15192.4,Cash
+ORD-30308,2026-06-15,North,Delhi,Swati Kulkarni,Grocery,Cooking Oil 1L,8,155,0.15,1054.0,Cash
+ORD-30309,2026-06-15,West,Mumbai,Sanjay Gupta,Grocery,Tea 500g,10,285,0.1,2565.0,Credit Card
+ORD-30310,2026-06-16,West,Mumbai,Naveen Reddy,Electronics,USB-C Cable,8,299,0.2,1913.6,Debit Card
+ORD-30311,2026-06-16,South,Hyderabad,Ashok Pandey,Home & Kitchen,Bedsheet Set,2,899,0.15,1528.3,Debit Card
+ORD-30312,2026-06-16,West,Pune,Pallavi Joshi,Electronics,Wireless Earbuds,5,1999,0.1,8995.5,Cash
+ORD-30313,2026-06-16,North,Delhi,Sanjay Gupta,Stationery,Notebook Pack (6),7,240,0.2,1344.0,Credit Card
+ORD-30314,2026-06-17,East,Kolkata,Naveen Reddy,Home & Kitchen,Mixer Grinder,4,2599,0,10396,UPI
+ORD-30315,2026-06-17,West,Pune,Rekha Nair,Stationery,Notebook Pack (6),8,240,0.1,1728.0,Cash
+ORD-30316,2026-06-19,South,Chennai,Sunita Devi,Electronics,Bluetooth Speaker,7,1499,0.05,9968.35,Cash
+ORD-30317,2026-06-19,East,Kolkata,Rekha Nair,Grocery,Toor Dal 1kg,10,165,0.1,1485.0,UPI
+ORD-30318,2026-06-20,South,Hyderabad,Ashok Pandey,Home & Kitchen,Steel Water Bottle,9,349,0.05,2983.95,UPI
+ORD-30319,2026-06-21,North,Delhi,Sunita Devi,Stationery,Gel Pens Box,9,120,0.15,918.0,Debit Card
+ORD-30320,2026-06-22,North,Lucknow,Mohit Sharma,Stationery,Gel Pens Box,2,120,0.1,216.0,Debit Card
+ORD-30321,2026-06-22,West,Ahmedabad,Imran Qureshi,Stationery,Gel Pens Box,7,120,0.1,756.0,UPI
+ORD-30322,2026-06-22,South,Bengaluru,Rekha Nair,Home & Kitchen,Bedsheet Set,3,899,0,2697,Wallet
+ORD-30323,2026-06-23,West,Mumbai,Deepika Rao,Electronics,Power Bank 10000mAh,4,1099,0.2,3516.8,Wallet
+ORD-30324,2026-06-24,South,Hyderabad,Pallavi Joshi,Stationery,Desk Organizer,8,450,0.15,3060.0,Credit Card
+ORD-30325,2026-06-24,South,Bengaluru,Mohit Sharma,Electronics,Power Bank 10000mAh,6,1099,0.2,5275.2,Debit Card
+ORD-30326,2026-06-24,South,Chennai,Rakesh Kumar,Electronics,USB-C Cable,7,299,0.15,1779.05,Net Banking
+ORD-30327,2026-06-25,North,Lucknow,Swati Kulkarni,Grocery,Cooking Oil 1L,3,155,0,465,UPI
+ORD-30328,2026-06-25,North,Lucknow,Naveen Reddy,Grocery,Basmati Rice 5kg,4,649,0.05,2466.2,Debit Card
+ORD-30329,2026-06-26,North,Lucknow,Deepika Rao,Stationery,Desk Organizer,4,450,0.15,1530.0,Credit Card
+ORD-30330,2026-06-26,West,Ahmedabad,Pallavi Joshi,Fashion,Denim Jeans,8,1299,0,10392,UPI
+ORD-30331,2026-06-26,North,Delhi,Rakesh Kumar,Home & Kitchen,Steel Water Bottle,5,349,0.05,1657.75,Cash
+ORD-30332,2026-06-27,North,Jaipur,Mohit Sharma,Grocery,Basmati Rice 5kg,9,649,0,5841,Cash
+ORD-30333,2026-06-28,South,Hyderabad,Sunita Devi,Home & Kitchen,Steel Water Bottle,3,349,0,1047,Credit Card
+ORD-30334,2026-06-28,South,Chennai,Naveen Reddy,Stationery,Desk Organizer,6,450,0.2,2160.0,Debit Card
+ORD-30335,2026-06-28,West,Ahmedabad,Sanjay Gupta,Grocery,Toor Dal 1kg,5,165,0.15,701.25,Cash
+ORD-30336,2026-06-28,North,Delhi,Naveen Reddy,Electronics,USB-C Cable,7,299,0,2093,Credit Card
+ORD-30337,2026-06-29,South,Bengaluru,Sanjay Gupta,Home & Kitchen,Bedsheet Set,9,899,0.05,7686.45,Credit Card
+ORD-30338,2026-06-30,North,Delhi,Sunita Devi,Electronics,Wireless Earbuds,1,1999,0.1,1799.1,Credit Card
+ORD-30339,2026-06-30,South,Hyderabad,Sanjay Gupta,Fashion,Backpack,3,999,0,2997,Cash
+ORD-30340,2026-07-01,North,Delhi,Rekha Nair,Electronics,Wireless Earbuds,1,1999,0,1999,Credit Card
+ORD-30341,2026-07-01,West,Ahmedabad,Pallavi Joshi,Electronics,Wireless Earbuds,8,1999,0,15992,UPI
+ORD-30342,2026-07-01,West,Ahmedabad,Deepika Rao,Stationery,Desk Organizer,4,450,0,1800,Debit Card
+ORD-30343,2026-07-02,North,Lucknow,Pallavi Joshi,Fashion,Denim Jeans,1,1299,0.05,1234.05,Credit Card
+ORD-30344,2026-07-02,North,Lucknow,Ashok Pandey,Electronics,Power Bank 10000mAh,5,1099,0.2,4396.0,Cash
+ORD-30345,2026-07-03,West,Mumbai,Swati Kulkarni,Electronics,USB-C Cable,2,299,0.05,568.1,Wallet
+ORD-30346,2026-07-03,North,Jaipur,Mohit Sharma,Fashion,Cotton Kurta,8,799,0.2,5113.6,Wallet
+ORD-30347,2026-07-03,South,Hyderabad,Swati Kulkarni,Fashion,Sports Shoes,9,1799,0.05,15381.45,UPI
+ORD-30348,2026-07-05,East,Kolkata,Rekha Nair,Grocery,Atta 10kg,10,449,0.2,3592.0,Debit Card
+ORD-30349,2026-07-05,East,Kolkata,Mohit Sharma,Grocery,Tea 500g,4,285,0.2,912.0,Net Banking
+ORD-30350,2026-07-05,West,Mumbai,Naveen Reddy,Grocery,Atta 10kg,8,449,0.1,3232.8,Credit Card
+ORD-30351,2026-07-05,West,Mumbai,Sanjay Gupta,Electronics,Smart Watch,7,2999,0.05,19943.35,UPI
+ORD-30352,2026-07-07,South,Hyderabad,Mohit Sharma,Home & Kitchen,LED Bulb Pack (4),1,399,0.15,339.15,Cash
+ORD-30353,2026-07-08,North,Delhi,Ashok Pandey,Home & Kitchen,LED Bulb Pack (4),9,399,0.1,3231.9,Net Banking
+ORD-30354,2026-07-09,North,Delhi,Jyoti Singh,Grocery,Cooking Oil 1L,1,155,0,155,Net Banking
+ORD-30355,2026-07-09,North,Jaipur,Ashok Pandey,Fashion,Backpack,7,999,0.05,6643.35,UPI
+ORD-30356,2026-07-09,North,Delhi,Jyoti Singh,Electronics,Smart Watch,7,2999,0,20993,Debit Card
+ORD-30357,2026-07-09,West,Pune,Ashok Pandey,Grocery,Tea 500g,4,285,0.1,1026.0,Credit Card
+ORD-30358,2026-07-09,West,Pune,Swati Kulkarni,Home & Kitchen,Bedsheet Set,10,899,0.15,7641.5,UPI
+ORD-30359,2026-07-10,North,Lucknow,Imran Qureshi,Grocery,Cooking Oil 1L,10,155,0.2,1240.0,Credit Card
+ORD-30360,2026-07-10,North,Lucknow,Rakesh Kumar,Home & Kitchen,Bedsheet Set,4,899,0.15,3056.6,UPI
+ORD-30361,2026-07-11,South,Bengaluru,Jyoti Singh,Fashion,Cotton Kurta,4,799,0,3196,Debit Card
+ORD-30362,2026-07-11,North,Lucknow,Rakesh Kumar,Electronics,Smart Watch,3,2999,0.2,7197.6,Cash
+ORD-30363,2026-07-11,South,Hyderabad,Sunita Devi,Home & Kitchen,Pressure Cooker 5L,3,1399,0.15,3567.45,Debit Card
+ORD-30364,2026-07-11,South,Hyderabad,Naveen Reddy,Home & Kitchen,LED Bulb Pack (4),4,399,0,1596,Cash
+ORD-30365,2026-07-12,South,Hyderabad,Imran Qureshi,Fashion,Cotton Kurta,4,799,0.1,2876.4,UPI
+ORD-30366,2026-07-12,North,Lucknow,Swati Kulkarni,Fashion,Silk Saree,7,3499,0.1,22043.7,Cash
+ORD-30367,2026-07-13,South,Hyderabad,Rakesh Kumar,Fashion,Backpack,1,999,0.2,799.2,Debit Card
+ORD-30368,2026-07-14,North,Delhi,Sanjay Gupta,Grocery,Toor Dal 1kg,1,165,0.05,156.75,UPI
+ORD-30369,2026-07-14,West,Mumbai,Sanjay Gupta,Grocery,Toor Dal 1kg,4,165,0.15,561.0,Credit Card
+ORD-30370,2026-07-15,North,Delhi,Rakesh Kumar,Electronics,Wireless Earbuds,2,1999,0.1,3598.2,Cash
+ORD-30371,2026-07-15,West,Pune,Sunita Devi,Fashion,Sports Shoes,9,1799,0,16191,Credit Card
+ORD-30372,2026-07-15,North,Delhi,Rekha Nair,Home & Kitchen,LED Bulb Pack (4),10,399,0,3990,Debit Card
+ORD-30373,2026-07-17,West,Mumbai,Swati Kulkarni,Electronics,Power Bank 10000mAh,4,1099,0.05,4176.2,UPI
+ORD-30374,2026-07-17,South,Hyderabad,Sanjay Gupta,Home & Kitchen,Bedsheet Set,5,899,0,4495,UPI
+ORD-30375,2026-07-19,West,Mumbai,Jyoti Singh,Electronics,Bluetooth Speaker,2,1499,0,2998,Credit Card
+ORD-30376,2026-07-19,South,Chennai,Naveen Reddy,Electronics,USB-C Cable,9,299,0.05,2556.45,Credit Card
+ORD-30377,2026-07-19,East,Kolkata,Sanjay Gupta,Electronics,Wireless Earbuds,2,1999,0.1,3598.2,Cash
+ORD-30378,2026-07-21,North,Lucknow,Swati Kulkarni,Fashion,Cotton Kurta,2,799,0.1,1438.2,UPI
+ORD-30379,2026-07-22,North,Jaipur,Naveen Reddy,Grocery,Tea 500g,3,285,0.15,726.75,Cash
+ORD-30380,2026-07-22,South,Chennai,Sanjay Gupta,Electronics,Bluetooth Speaker,3,1499,0.1,4047.3,Cash
+ORD-30381,2026-07-22,North,Lucknow,Pallavi Joshi,Fashion,Cotton Kurta,3,799,0.2,1917.6,Wallet
+ORD-30382,2026-07-22,West,Mumbai,Swati Kulkarni,Stationery,Notebook Pack (6),5,240,0.15,1020.0,Cash
+ORD-30383,2026-07-23,South,Bengaluru,Pallavi Joshi,Electronics,Smart Watch,8,2999,0.1,21592.8,Debit Card
+ORD-30384,2026-07-23,South,Hyderabad,Sunita Devi,Home & Kitchen,LED Bulb Pack (4),2,399,0.15,678.3,UPI
+ORD-30385,2026-07-23,North,Lucknow,Rakesh Kumar,Electronics,Smart Watch,2,2999,0.2,4798.4,Net Banking
+ORD-30386,2026-07-23,South,Chennai,Mohit Sharma,Stationery,Geometry Box,4,180,0.2,576.0,UPI
+ORD-30387,2026-07-23,West,Ahmedabad,Sanjay Gupta,Home & Kitchen,Mixer Grinder,7,2599,0.05,17283.35,UPI
+ORD-30388,2026-07-23,South,Bengaluru,Swati Kulkarni,Home & Kitchen,Pressure Cooker 5L,3,1399,0.05,3987.15,Cash
+ORD-30389,2026-07-23,South,Chennai,Sunita Devi,Grocery,Cooking Oil 1L,2,155,0,310,Net Banking
+ORD-30390,2026-07-24,North,Delhi,Jyoti Singh,Electronics,USB-C Cable,2,299,0,598,UPI
+ORD-30391,2026-07-24,West,Ahmedabad,Jyoti Singh,Fashion,Backpack,3,999,0.15,2547.45,Cash
+ORD-30392,2026-07-24,North,Lucknow,Naveen Reddy,Home & Kitchen,Pressure Cooker 5L,6,1399,0,8394,Cash
+ORD-30393,2026-07-24,South,Hyderabad,Imran Qureshi,Home & Kitchen,Pressure Cooker 5L,8,1399,0.1,10072.8,Net Banking
+ORD-30394,2026-07-25,North,Jaipur,Swati Kulkarni,Grocery,Atta 10kg,8,449,0,3592,UPI
+ORD-30395,2026-07-26,North,Lucknow,Sunita Devi,Grocery,Atta 10kg,7,449,0.1,2828.7,Net Banking
+ORD-30396,2026-07-27,South,Hyderabad,Rekha Nair,Home & Kitchen,LED Bulb Pack (4),3,399,0.2,957.6,Wallet
+ORD-30397,2026-07-28,West,Pune,Naveen Reddy,Stationery,Desk Organizer,9,450,0,4050,UPI
+ORD-30398,2026-07-30,West,Pune,Jyoti Singh,Stationery,Highlighters Set,7,199,0.1,1253.7,Net Banking
+ORD-30399,2026-07-30,East,Kolkata,Deepika Rao,Fashion,Silk Saree,1,3499,0.1,3149.1,UPI
+ORD-30400,2026-07-31,East,Kolkata,Jyoti Singh,Electronics,Smart Watch,10,2999,0.2,23992.0,Credit Card
+ORD-30401,2026-08-03,West,Pune,Rakesh Kumar,Electronics,Bluetooth Speaker,10,1499,0.1,13491.0,UPI
+ORD-30402,2026-08-04,North,Jaipur,Rakesh Kumar,Fashion,Cotton Kurta,7,799,0.05,5313.35,Net Banking
+ORD-30403,2026-08-04,West,Pune,Mohit Sharma,Grocery,Atta 10kg,3,449,0.05,1279.65,UPI
+ORD-30404,2026-08-04,South,Chennai,Pallavi Joshi,Electronics,Bluetooth Speaker,5,1499,0.05,7120.25,Wallet
+ORD-30405,2026-08-04,East,Kolkata,Rekha Nair,Fashion,Cotton Kurta,5,799,0,3995,UPI
+ORD-30406,2026-08-04,South,Bengaluru,Pallavi Joshi,Electronics,Wireless Earbuds,2,1999,0.1,3598.2,UPI
+ORD-30407,2026-08-04,South,Chennai,Rekha Nair,Fashion,Sports Shoes,6,1799,0.1,9714.6,Credit Card
+ORD-30408,2026-08-05,West,Ahmedabad,Naveen Reddy,Fashion,Silk Saree,4,3499,0.2,11196.8,Cash
+ORD-30409,2026-08-05,South,Hyderabad,Imran Qureshi,Fashion,Backpack,6,999,0.05,5694.3,UPI
+ORD-30410,2026-08-06,South,Chennai,Sanjay Gupta,Home & Kitchen,Pressure Cooker 5L,7,1399,0,9793,Debit Card
+ORD-30411,2026-08-06,West,Pune,Rekha Nair,Stationery,Notebook Pack (6),6,240,0.2,1152.0,Cash
+ORD-30412,2026-08-06,South,Chennai,Swati Kulkarni,Electronics,Smart Watch,1,2999,0.15,2549.15,Cash
+ORD-30413,2026-08-07,West,Pune,Ashok Pandey,Fashion,Sports Shoes,8,1799,0.2,11513.6,Wallet
+ORD-30414,2026-08-07,South,Hyderabad,Rekha Nair,Electronics,Wireless Earbuds,7,1999,0.2,11194.4,UPI
+ORD-30415,2026-08-07,South,Bengaluru,Rakesh Kumar,Home & Kitchen,Steel Water Bottle,6,349,0.2,1675.2,Debit Card
+ORD-30416,2026-08-07,North,Delhi,Deepika Rao,Home & Kitchen,Steel Water Bottle,2,349,0.2,558.4,UPI
+ORD-30417,2026-08-08,South,Bengaluru,Rekha Nair,Electronics,Bluetooth Speaker,1,1499,0.2,1199.2,Wallet
+ORD-30418,2026-08-08,South,Hyderabad,Rakesh Kumar,Grocery,Cooking Oil 1L,1,155,0.15,131.75,Cash
+ORD-30419,2026-08-09,South,Bengaluru,Rakesh Kumar,Fashion,Cotton Kurta,8,799,0.2,5113.6,Cash
+ORD-30420,2026-08-11,South,Chennai,Deepika Rao,Electronics,Bluetooth Speaker,3,1499,0.2,3597.6,Debit Card
+ORD-30421,2026-08-11,West,Mumbai,Sunita Devi,Stationery,Gel Pens Box,10,120,0.15,1020.0,Cash
+ORD-30422,2026-08-11,North,Delhi,Swati Kulkarni,Grocery,Tea 500g,4,285,0.15,969.0,Net Banking
+ORD-30423,2026-08-12,North,Jaipur,Deepika Rao,Home & Kitchen,Mixer Grinder,8,2599,0.1,18712.8,Debit Card
+ORD-30424,2026-08-12,North,Jaipur,Rekha Nair,Home & Kitchen,Mixer Grinder,7,2599,0,18193,UPI
+ORD-30425,2026-08-13,West,Pune,Swati Kulkarni,Electronics,Power Bank 10000mAh,9,1099,0.05,9396.45,UPI
+ORD-30426,2026-08-13,East,Kolkata,Ashok Pandey,Grocery,Atta 10kg,5,449,0.2,1796.0,Net Banking
+ORD-30427,2026-08-13,South,Chennai,Ashok Pandey,Home & Kitchen,Bedsheet Set,5,899,0,4495,Debit Card
+ORD-30428,2026-08-13,South,Hyderabad,Pallavi Joshi,Electronics,Bluetooth Speaker,1,1499,0.1,1349.1,UPI
+ORD-30429,2026-08-14,South,Hyderabad,Rakesh Kumar,Home & Kitchen,Bedsheet Set,10,899,0.05,8540.5,UPI
+ORD-30430,2026-08-15,East,Kolkata,Sanjay Gupta,Grocery,Cooking Oil 1L,6,155,0.1,837.0,Debit Card
+ORD-30431,2026-08-16,South,Hyderabad,Rekha Nair,Electronics,Power Bank 10000mAh,9,1099,0.15,8407.35,Credit Card
+ORD-30432,2026-08-16,North,Delhi,Sanjay Gupta,Electronics,Smart Watch,10,2999,0.2,23992.0,Credit Card
+ORD-30433,2026-08-16,South,Bengaluru,Ashok Pandey,Grocery,Cooking Oil 1L,3,155,0,465,Cash
+ORD-30434,2026-08-17,West,Ahmedabad,Rakesh Kumar,Fashion,Denim Jeans,3,1299,0,3897,Wallet
+ORD-30435,2026-08-17,South,Chennai,Naveen Reddy,Home & Kitchen,Bedsheet Set,7,899,0.15,5349.05,Net Banking
+ORD-30436,2026-08-18,North,Delhi,Rekha Nair,Grocery,Toor Dal 1kg,2,165,0.2,264.0,UPI
+ORD-30437,2026-08-19,South,Bengaluru,Sunita Devi,Fashion,Denim Jeans,5,1299,0.1,5845.5,Debit Card
+ORD-30438,2026-08-19,North,Delhi,Swati Kulkarni,Fashion,Sports Shoes,2,1799,0.2,2878.4,UPI
+ORD-30439,2026-08-19,North,Jaipur,Imran Qureshi,Fashion,Sports Shoes,1,1799,0.15,1529.15,Net Banking
+ORD-30440,2026-08-19,West,Ahmedabad,Mohit Sharma,Grocery,Tea 500g,8,285,0.15,1938.0,UPI
+ORD-30441,2026-08-20,South,Bengaluru,Pallavi Joshi,Stationery,Desk Organizer,1,450,0,450,Cash
+ORD-30442,2026-08-22,West,Mumbai,Imran Qureshi,Home & Kitchen,Steel Water Bottle,9,349,0.2,2512.8,Debit Card
+ORD-30443,2026-08-22,South,Chennai,Naveen Reddy,Stationery,Geometry Box,1,180,0.1,162.0,Cash
+ORD-30444,2026-08-23,South,Hyderabad,Rakesh Kumar,Fashion,Sports Shoes,8,1799,0,14392,Wallet
+ORD-30445,2026-08-23,North,Jaipur,Rekha Nair,Electronics,Smart Watch,3,2999,0,8997,Cash
+ORD-30446,2026-08-23,North,Jaipur,Naveen Reddy,Fashion,Silk Saree,9,3499,0.15,26767.35,Net Banking
+ORD-30447,2026-08-24,South,Chennai,Naveen Reddy,Electronics,Wireless Earbuds,5,1999,0,9995,Credit Card
+ORD-30448,2026-08-24,West,Pune,Swati Kulkarni,Home & Kitchen,Steel Water Bottle,6,349,0.05,1989.3,UPI
+ORD-30449,2026-08-24,East,Kolkata,Mohit Sharma,Home & Kitchen,Bedsheet Set,1,899,0.15,764.15,UPI
+ORD-30450,2026-08-24,West,Mumbai,Imran Qureshi,Stationery,Highlighters Set,9,199,0.05,1701.45,Debit Card
+ORD-30451,2026-08-25,North,Jaipur,Jyoti Singh,Stationery,Highlighters Set,1,199,0.2,159.2,Credit Card
+ORD-30452,2026-08-25,West,Mumbai,Imran Qureshi,Stationery,Gel Pens Box,7,120,0.15,714.0,UPI
+ORD-30453,2026-08-26,West,Pune,Sunita Devi,Fashion,Denim Jeans,10,1299,0.1,11691.0,UPI
+ORD-30454,2026-08-26,South,Bengaluru,Mohit Sharma,Stationery,Geometry Box,3,180,0.15,459.0,Cash
+ORD-30455,2026-08-26,West,Ahmedabad,Pallavi Joshi,Electronics,Smart Watch,9,2999,0.05,25641.45,UPI
+ORD-30456,2026-08-26,South,Chennai,Rakesh Kumar,Fashion,Denim Jeans,10,1299,0.15,11041.5,Wallet
+ORD-30457,2026-08-27,South,Bengaluru,Rekha Nair,Fashion,Backpack,6,999,0.05,5694.3,UPI
+ORD-30458,2026-08-27,South,Hyderabad,Sunita Devi,Home & Kitchen,Mixer Grinder,10,2599,0,25990,Credit Card
+ORD-30459,2026-08-28,North,Delhi,Rakesh Kumar,Electronics,Power Bank 10000mAh,3,1099,0,3297,Cash
+ORD-30460,2026-08-29,East,Kolkata,Mohit Sharma,Fashion,Sports Shoes,2,1799,0,3598,UPI
+ORD-30461,2026-08-29,North,Jaipur,Pallavi Joshi,Fashion,Cotton Kurta,10,799,0.2,6392.0,Credit Card
+ORD-30462,2026-08-29,South,Hyderabad,Deepika Rao,Grocery,Toor Dal 1kg,7,165,0.15,981.75,Credit Card
+ORD-30463,2026-08-31,South,Bengaluru,Mohit Sharma,Grocery,Tea 500g,1,285,0.2,228.0,Debit Card
+ORD-30464,2026-08-31,West,Ahmedabad,Sanjay Gupta,Electronics,Wireless Earbuds,2,1999,0.1,3598.2,UPI
+ORD-30465,2026-08-31,North,Jaipur,Naveen Reddy,Home & Kitchen,Steel Water Bottle,3,349,0.05,994.65,UPI
+ORD-30466,2026-08-31,West,Pune,Imran Qureshi,Fashion,Cotton Kurta,10,799,0.2,6392.0,UPI
+ORD-30467,2026-08-31,South,Bengaluru,Rekha Nair,Fashion,Denim Jeans,5,1299,0.1,5845.5,Wallet
+ORD-30468,2026-08-31,South,Hyderabad,Pallavi Joshi,Stationery,Geometry Box,3,180,0.1,486.0,Net Banking
+ORD-30469,2026-08-31,South,Bengaluru,Sunita Devi,Home & Kitchen,LED Bulb Pack (4),4,399,0.05,1516.2,Credit Card
+ORD-30470,2026-08-31,West,Mumbai,Rakesh Kumar,Home & Kitchen,Pressure Cooker 5L,10,1399,0.2,11192.0,UPI
+ORD-30471,2026-09-01,South,Hyderabad,Mohit Sharma,Stationery,Desk Organizer,7,450,0.1,2835.0,Debit Card
+ORD-30472,2026-09-02,South,Hyderabad,Sanjay Gupta,Stationery,Gel Pens Box,4,120,0,480,Net Banking
+ORD-30473,2026-09-02,South,Hyderabad,Jyoti Singh,Stationery,Highlighters Set,9,199,0,1791,UPI
+ORD-30474,2026-09-02,North,Delhi,Mohit Sharma,Home & Kitchen,Pressure Cooker 5L,2,1399,0.05,2658.1,UPI
+ORD-30475,2026-09-03,West,Ahmedabad,Imran Qureshi,Grocery,Basmati Rice 5kg,9,649,0.05,5548.95,Net Banking
+ORD-30476,2026-09-03,South,Bengaluru,Sanjay Gupta,Electronics,Bluetooth Speaker,3,1499,0.05,4272.15,Debit Card
+ORD-30477,2026-09-03,West,Ahmedabad,Rekha Nair,Home & Kitchen,Steel Water Bottle,2,349,0,698,Credit Card
+ORD-30478,2026-09-03,West,Ahmedabad,Naveen Reddy,Grocery,Cooking Oil 1L,5,155,0.05,736.25,Cash
+ORD-30479,2026-09-04,North,Jaipur,Sunita Devi,Electronics,Bluetooth Speaker,2,1499,0.05,2848.1,UPI
+ORD-30480,2026-09-05,West,Pune,Ashok Pandey,Fashion,Silk Saree,7,3499,0.2,19594.4,Cash
+ORD-30481,2026-09-06,North,Delhi,Pallavi Joshi,Home & Kitchen,LED Bulb Pack (4),4,399,0.15,1356.6,Debit Card
+ORD-30482,2026-09-06,East,Kolkata,Jyoti Singh,Grocery,Tea 500g,4,285,0.15,969.0,UPI
+ORD-30483,2026-09-06,South,Hyderabad,Rakesh Kumar,Electronics,Power Bank 10000mAh,2,1099,0.2,1758.4,Credit Card
+ORD-30484,2026-09-06,North,Lucknow,Rakesh Kumar,Grocery,Basmati Rice 5kg,2,649,0.15,1103.3,Net Banking
+ORD-30485,2026-09-06,South,Bengaluru,Imran Qureshi,Electronics,Smart Watch,4,2999,0.15,10196.6,Credit Card
+ORD-30486,2026-09-07,South,Chennai,Jyoti Singh,Stationery,Geometry Box,8,180,0.1,1296.0,Cash
+ORD-30487,2026-09-09,West,Mumbai,Ashok Pandey,Fashion,Silk Saree,6,3499,0.05,19944.3,Cash
+ORD-30488,2026-09-09,North,Jaipur,Rekha Nair,Grocery,Toor Dal 1kg,3,165,0.2,396.0,UPI
+ORD-30489,2026-09-10,South,Bengaluru,Sanjay Gupta,Grocery,Tea 500g,1,285,0,285,UPI
+ORD-30490,2026-09-10,South,Bengaluru,Sanjay Gupta,Stationery,Geometry Box,8,180,0.1,1296.0,Credit Card
+ORD-30491,2026-09-10,South,Hyderabad,Rakesh Kumar,Fashion,Denim Jeans,9,1299,0.15,9937.35,Cash
+ORD-30492,2026-09-11,West,Pune,Rakesh Kumar,Electronics,Smart Watch,2,2999,0.05,5698.1,Credit Card
+ORD-30493,2026-09-12,South,Chennai,Rakesh Kumar,Stationery,Geometry Box,3,180,0,540,UPI
+ORD-30494,2026-09-12,South,Bengaluru,Sanjay Gupta,Grocery,Basmati Rice 5kg,10,649,0,6490,UPI
+ORD-30495,2026-09-12,East,Kolkata,Swati Kulkarni,Fashion,Silk Saree,9,3499,0.2,25192.8,Wallet
+ORD-30496,2026-09-13,East,Kolkata,Rakesh Kumar,Stationery,Gel Pens Box,2,120,0.15,204.0,Credit Card
+ORD-30497,2026-09-13,West,Pune,Jyoti Singh,Fashion,Denim Jeans,5,1299,0.1,5845.5,Credit Card
+ORD-30498,2026-09-14,North,Lucknow,Sanjay Gupta,Home & Kitchen,Mixer Grinder,7,2599,0.05,17283.35,Cash
+ORD-30499,2026-09-14,North,Delhi,Swati Kulkarni,Fashion,Sports Shoes,5,1799,0.05,8545.25,Wallet
+ORD-30500,2026-09-14,South,Bengaluru,Sunita Devi,Home & Kitchen,Bedsheet Set,3,899,0.15,2292.45,UPI

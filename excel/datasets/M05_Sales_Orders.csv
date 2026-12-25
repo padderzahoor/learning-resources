@@ -1,0 +1,301 @@
+﻿Order ID,Order Date,Region,City,Salesperson,Category,Product,Qty,Amount,Payment Mode,Status
+ORD-40001,2026-09-03,South,Chennai,Aditi Fernandes,Fashion,Silk Saree,14,48986,Credit Card,Cancelled
+ORD-40002,2026-03-30,South,Chennai,Kabir Reddy,Fashion,Sports Shoes,24,43176,UPI,Pending
+ORD-40003,2026-02-15,West,Mumbai,Sanjay Qureshi,Electronics,Smart Watch,9,26991,Debit Card,Delivered
+ORD-40004,2026-06-09,South,Hyderabad,Uday Sharma,Home & Kitchen,Mixer Grinder,28,72772,UPI,Delivered
+ORD-40005,2026-08-14,South,Hyderabad,Lakshya Anand,Home & Kitchen,LED Bulb Pack,20,7980,Debit Card,Delivered
+ORD-40006,2026-05-21,South,Chennai,Sanjay Qureshi,Electronics,Bluetooth Speaker,16,23984,UPI,Pending
+ORD-40007,2026-03-27,South,Chennai,Uday Sharma,Grocery,Cooking Oil 1L,25,3875,Debit Card,Delivered
+ORD-40008,2026-08-21,North,Jaipur,Aditi Singh,Grocery,Tea 500g,29,8265,Debit Card,Delivered
+ORD-40009,2026-01-15,North,Jaipur,Chirag Sharma,Electronics,Wireless Earbuds,17,33983,Cash,Delivered
+ORD-40010,2026-07-03,North,Jaipur,Reyansh Kapoor,Fashion,Sports Shoes,5,8995,UPI,Pending
+ORD-40011,2026-04-11,East,Kolkata,Chirag Sharma,Home & Kitchen,LED Bulb Pack,12,4788,UPI,Cancelled
+ORD-40012,2026-07-24,South,Hyderabad,Sanjay Qureshi,Fashion,Cotton Kurta,26,20774,UPI,Cancelled
+ORD-40013,2026-02-26,West,Mumbai,Swati Trivedi,Home & Kitchen,Pressure Cooker,25,34975,Cash,Pending
+ORD-40014,2026-09-03,North,Delhi,Mihir Kulkarni,Home & Kitchen,LED Bulb Pack,25,9975,UPI,Pending
+ORD-40015,2026-04-02,West,Pune,Swati Trivedi,Grocery,Cooking Oil 1L,17,2635,Net Banking,Delivered
+ORD-40016,2026-05-22,North,Jaipur,Ansh Rao,Fashion,Silk Saree,18,62982,UPI,Delivered
+ORD-40017,2026-04-23,North,Jaipur,Aditi Singh,Home & Kitchen,Steel Bottle,1,349,Wallet,Delivered
+ORD-40018,2026-03-19,North,Delhi,Kabir Reddy,Fashion,Cotton Kurta,9,7191,Debit Card,Delivered
+ORD-40019,2026-01-27,East,Kolkata,Sanjay Qureshi,Home & Kitchen,Mixer Grinder,2,5198,UPI,Cancelled
+ORD-40020,2026-08-30,East,Kolkata,Lakshya Anand,Home & Kitchen,Pressure Cooker,14,19586,Cash,Delivered
+ORD-40021,2026-02-23,North,Delhi,Gaurav Pandey,Electronics,Smart Watch,22,65978,UPI,Delivered
+ORD-40022,2026-06-06,South,Bengaluru,Uday Sharma,Fashion,Denim Jeans,30,38970,UPI,Delivered
+ORD-40023,2026-07-19,North,Delhi,Gaurav Pandey,Home & Kitchen,Steel Bottle,14,4886,UPI,Cancelled
+ORD-40024,2026-08-02,East,Kolkata,Aditi Fernandes,Electronics,Bluetooth Speaker,14,20986,Net Banking,Pending
+ORD-40025,2026-03-14,South,Bengaluru,Kabir Reddy,Electronics,USB-C Cable,11,3289,Wallet,Delivered
+ORD-40026,2026-02-20,South,Hyderabad,Lakshya Anand,Electronics,Bluetooth Speaker,14,20986,Cash,Cancelled
+ORD-40027,2026-06-29,South,Hyderabad,Reyansh Kapoor,Fashion,Silk Saree,6,20994,Credit Card,Delivered
+ORD-40028,2026-01-21,South,Bengaluru,Gaurav Pandey,Grocery,Tea 500g,20,5700,UPI,Pending
+ORD-40029,2026-05-06,West,Mumbai,Gaurav Pandey,Fashion,Sports Shoes,13,23387,Debit Card,Cancelled
+ORD-40030,2026-09-15,East,Kolkata,Aditi Fernandes,Fashion,Backpack,17,16983,UPI,Delivered
+ORD-40031,2026-09-01,South,Bengaluru,Kabir Reddy,Fashion,Sports Shoes,18,32382,UPI,Delivered
+ORD-40032,2026-03-12,West,Pune,Kabir Reddy,Home & Kitchen,Pressure Cooker,20,27980,Net Banking,Delivered
+ORD-40033,2026-06-20,South,Chennai,Reyansh Kapoor,Home & Kitchen,Mixer Grinder,5,12995,Credit Card,Delivered
+ORD-40034,2026-07-17,South,Bengaluru,Mihir Kulkarni,Fashion,Sports Shoes,12,21588,UPI,Pending
+ORD-40035,2026-04-03,East,Kolkata,Reyansh Kapoor,Fashion,Sports Shoes,4,7196,UPI,Cancelled
+ORD-40036,2026-02-24,North,Delhi,Swati Trivedi,Home & Kitchen,Mixer Grinder,2,5198,UPI,Delivered
+ORD-40037,2026-03-15,West,Mumbai,Ansh Rao,Electronics,Power Bank,3,3297,Debit Card,Delivered
+ORD-40038,2026-05-15,East,Kolkata,Kabir Reddy,Fashion,Cotton Kurta,3,2397,Cash,Pending
+ORD-40039,2026-07-28,North,Jaipur,Ansh Rao,Fashion,Denim Jeans,9,11691,Cash,Delivered
+ORD-40040,2026-08-25,North,Delhi,Ansh Rao,Home & Kitchen,LED Bulb Pack,15,5985,UPI,Delivered
+ORD-40041,2026-07-18,South,Hyderabad,Aditi Fernandes,Fashion,Cotton Kurta,20,15980,Net Banking,Delivered
+ORD-40042,2026-03-09,East,Kolkata,Chirag Sharma,Electronics,Power Bank,15,16485,Net Banking,Pending
+ORD-40043,2026-05-07,South,Hyderabad,Swati Trivedi,Grocery,Toor Dal 1kg,28,4620,Cash,Delivered
+ORD-40044,2026-08-18,North,Delhi,Mihir Kulkarni,Electronics,Power Bank,24,26376,Cash,Delivered
+ORD-40045,2026-03-26,North,Jaipur,Kabir Reddy,Home & Kitchen,Bedsheet Set,15,13485,UPI,Delivered
+ORD-40046,2026-07-03,West,Pune,Mihir Kulkarni,Electronics,USB-C Cable,7,2093,UPI,Delivered
+ORD-40047,2026-01-16,West,Mumbai,Chirag Sharma,Electronics,Bluetooth Speaker,23,34477,UPI,Pending
+ORD-40048,2026-02-24,South,Bengaluru,Ansh Rao,Electronics,Power Bank,7,7693,UPI,Delivered
+ORD-40049,2026-05-30,North,Jaipur,Gaurav Pandey,Electronics,Smart Watch,14,41986,Debit Card,Delivered
+ORD-40050,2026-07-01,West,Pune,Lakshya Anand,Fashion,Backpack,29,28971,UPI,Delivered
+ORD-40051,2026-08-23,North,Delhi,Swati Trivedi,Home & Kitchen,Steel Bottle,14,4886,Cash,Pending
+ORD-40052,2026-01-20,West,Pune,Kabir Reddy,Fashion,Denim Jeans,16,20784,UPI,Pending
+ORD-40053,2026-03-08,West,Pune,Lakshya Anand,Electronics,Bluetooth Speaker,20,29980,Cash,Cancelled
+ORD-40054,2026-01-03,South,Chennai,Uday Sharma,Electronics,USB-C Cable,20,5980,Cash,Delivered
+ORD-40055,2026-05-26,East,Kolkata,Sanjay Qureshi,Home & Kitchen,LED Bulb Pack,5,1995,Wallet,Delivered
+ORD-40056,2026-03-12,West,Mumbai,Reyansh Kapoor,Home & Kitchen,Steel Bottle,30,10470,UPI,Delivered
+ORD-40057,2026-02-19,West,Mumbai,Reyansh Kapoor,Grocery,Cooking Oil 1L,12,1860,UPI,Delivered
+ORD-40058,2026-04-01,West,Mumbai,Mihir Kulkarni,Grocery,Toor Dal 1kg,6,990,Cash,Delivered
+ORD-40059,2026-06-01,East,Kolkata,Uday Sharma,Electronics,Smart Watch,8,23992,Debit Card,Cancelled
+ORD-40060,2026-07-01,West,Pune,Aditi Fernandes,Electronics,Smart Watch,26,77974,UPI,Cancelled
+ORD-40061,2026-01-03,South,Bengaluru,Lakshya Anand,Home & Kitchen,Pressure Cooker,25,34975,Credit Card,Delivered
+ORD-40062,2026-09-04,North,Delhi,Sanjay Qureshi,Electronics,Bluetooth Speaker,12,17988,Wallet,Pending
+ORD-40063,2026-01-31,West,Pune,Aditi Fernandes,Home & Kitchen,LED Bulb Pack,11,4389,UPI,Delivered
+ORD-40064,2026-04-13,South,Hyderabad,Mihir Kulkarni,Fashion,Sports Shoes,13,23387,Net Banking,Delivered
+ORD-40065,2026-08-28,West,Mumbai,Reyansh Kapoor,Fashion,Sports Shoes,25,44975,Cash,Delivered
+ORD-40066,2026-09-01,South,Hyderabad,Aditi Fernandes,Home & Kitchen,Steel Bottle,20,6980,Cash,Delivered
+ORD-40067,2026-07-02,North,Delhi,Ansh Rao,Grocery,Atta 10kg,16,7184,UPI,Delivered
+ORD-40068,2026-04-02,South,Bengaluru,Swati Trivedi,Grocery,Atta 10kg,18,8082,Credit Card,Delivered
+ORD-40069,2026-09-07,North,Delhi,Reyansh Kapoor,Grocery,Atta 10kg,7,3143,Cash,Delivered
+ORD-40070,2026-03-24,North,Jaipur,Aditi Singh,Electronics,Wireless Earbuds,14,27986,Credit Card,Delivered
+ORD-40071,2026-03-15,West,Mumbai,Aditi Fernandes,Grocery,Tea 500g,25,7125,Debit Card,Pending
+ORD-40072,2026-03-23,North,Jaipur,Uday Sharma,Fashion,Cotton Kurta,16,12784,Wallet,Delivered
+ORD-40073,2026-07-12,West,Mumbai,Uday Sharma,Electronics,Wireless Earbuds,7,13993,Cash,Delivered
+ORD-40074,2026-07-26,South,Chennai,Kabir Reddy,Grocery,Tea 500g,20,5700,Credit Card,Cancelled
+ORD-40075,2026-06-30,North,Delhi,Kabir Reddy,Electronics,Smart Watch,7,20993,Credit Card,Delivered
+ORD-40076,2026-01-26,South,Bengaluru,Lakshya Anand,Grocery,Cooking Oil 1L,10,1550,Cash,Delivered
+ORD-40077,2026-05-06,North,Delhi,Chirag Sharma,Fashion,Sports Shoes,25,44975,Cash,Delivered
+ORD-40078,2026-03-21,South,Chennai,Aditi Singh,Grocery,Basmati Rice 5kg,29,18821,UPI,Delivered
+ORD-40079,2026-04-25,West,Mumbai,Gaurav Pandey,Fashion,Cotton Kurta,6,4794,Net Banking,Delivered
+ORD-40080,2026-02-24,South,Hyderabad,Chirag Sharma,Electronics,Wireless Earbuds,18,35982,Credit Card,Delivered
+ORD-40081,2026-01-30,South,Bengaluru,Ansh Rao,Home & Kitchen,Mixer Grinder,10,25990,Debit Card,Delivered
+ORD-40082,2026-05-23,East,Kolkata,Aditi Fernandes,Electronics,Wireless Earbuds,20,39980,UPI,Delivered
+ORD-40083,2026-08-16,South,Chennai,Gaurav Pandey,Electronics,Smart Watch,23,68977,Debit Card,Delivered
+ORD-40084,2026-05-05,North,Jaipur,Ansh Rao,Fashion,Sports Shoes,8,14392,UPI,Delivered
+ORD-40085,2026-06-28,North,Jaipur,Chirag Sharma,Home & Kitchen,Mixer Grinder,30,77970,Cash,Delivered
+ORD-40086,2026-05-28,North,Jaipur,Ansh Rao,Home & Kitchen,Pressure Cooker,19,26581,Wallet,Delivered
+ORD-40087,2026-06-16,East,Kolkata,Aditi Singh,Electronics,USB-C Cable,24,7176,UPI,Delivered
+ORD-40088,2026-08-22,North,Delhi,Aditi Singh,Home & Kitchen,Mixer Grinder,29,75371,Debit Card,Pending
+ORD-40089,2026-01-17,South,Bengaluru,Mihir Kulkarni,Electronics,Power Bank,29,31871,Debit Card,Delivered
+ORD-40090,2026-05-20,West,Mumbai,Aditi Fernandes,Home & Kitchen,LED Bulb Pack,14,5586,Cash,Delivered
+ORD-40091,2026-07-11,South,Hyderabad,Swati Trivedi,Grocery,Tea 500g,26,7410,Debit Card,Delivered
+ORD-40092,2026-01-19,East,Kolkata,Sanjay Qureshi,Electronics,Wireless Earbuds,23,45977,Credit Card,Delivered
+ORD-40093,2026-05-02,North,Delhi,Ansh Rao,Electronics,USB-C Cable,16,4784,Cash,Delivered
+ORD-40094,2026-05-14,East,Kolkata,Lakshya Anand,Fashion,Denim Jeans,21,27279,Debit Card,Delivered
+ORD-40095,2026-04-24,North,Delhi,Chirag Sharma,Grocery,Toor Dal 1kg,24,3960,Cash,Cancelled
+ORD-40096,2026-08-26,North,Jaipur,Aditi Singh,Home & Kitchen,Steel Bottle,7,2443,Debit Card,Delivered
+ORD-40097,2026-06-22,North,Jaipur,Gaurav Pandey,Home & Kitchen,Bedsheet Set,15,13485,UPI,Delivered
+ORD-40098,2026-09-08,South,Chennai,Uday Sharma,Electronics,Power Bank,19,20881,UPI,Delivered
+ORD-40099,2026-07-26,East,Kolkata,Ansh Rao,Home & Kitchen,Mixer Grinder,13,33787,Credit Card,Delivered
+ORD-40100,2026-03-10,South,Bengaluru,Swati Trivedi,Home & Kitchen,Bedsheet Set,13,11687,Debit Card,Delivered
+ORD-40101,2026-09-14,South,Chennai,Swati Trivedi,Electronics,Smart Watch,12,35988,UPI,Delivered
+ORD-40102,2026-02-28,North,Jaipur,Chirag Sharma,Grocery,Atta 10kg,20,8980,Credit Card,Delivered
+ORD-40103,2026-01-13,East,Kolkata,Chirag Sharma,Home & Kitchen,Pressure Cooker,29,40571,Net Banking,Delivered
+ORD-40104,2026-03-04,North,Delhi,Uday Sharma,Fashion,Cotton Kurta,5,3995,UPI,Delivered
+ORD-40105,2026-08-21,South,Chennai,Aditi Singh,Grocery,Atta 10kg,23,10327,Credit Card,Delivered
+ORD-40106,2026-07-04,South,Hyderabad,Gaurav Pandey,Home & Kitchen,Mixer Grinder,7,18193,Credit Card,Cancelled
+ORD-40107,2026-09-18,West,Mumbai,Gaurav Pandey,Home & Kitchen,Steel Bottle,8,2792,Net Banking,Delivered
+ORD-40108,2026-07-02,South,Chennai,Aditi Fernandes,Electronics,Power Bank,14,15386,UPI,Delivered
+ORD-40109,2026-09-14,North,Delhi,Mihir Kulkarni,Home & Kitchen,Bedsheet Set,29,26071,Wallet,Pending
+ORD-40110,2026-08-02,South,Bengaluru,Sanjay Qureshi,Home & Kitchen,Pressure Cooker,26,36374,UPI,Delivered
+ORD-40111,2026-02-15,West,Pune,Sanjay Qureshi,Fashion,Denim Jeans,1,1299,Cash,Pending
+ORD-40112,2026-02-15,North,Jaipur,Mihir Kulkarni,Fashion,Silk Saree,26,90974,UPI,Cancelled
+ORD-40113,2026-06-30,South,Chennai,Gaurav Pandey,Fashion,Silk Saree,20,69980,UPI,Cancelled
+ORD-40114,2026-07-02,North,Delhi,Ansh Rao,Grocery,Tea 500g,23,6555,UPI,Delivered
+ORD-40115,2026-09-12,North,Delhi,Uday Sharma,Fashion,Denim Jeans,11,14289,Wallet,Delivered
+ORD-40116,2026-01-01,West,Pune,Aditi Singh,Fashion,Cotton Kurta,15,11985,UPI,Delivered
+ORD-40117,2026-02-16,South,Bengaluru,Lakshya Anand,Fashion,Sports Shoes,28,50372,Debit Card,Cancelled
+ORD-40118,2026-06-04,West,Pune,Sanjay Qureshi,Grocery,Atta 10kg,16,7184,Cash,Delivered
+ORD-40119,2026-07-13,South,Hyderabad,Kabir Reddy,Grocery,Basmati Rice 5kg,11,7139,Wallet,Delivered
+ORD-40120,2026-06-28,West,Pune,Ansh Rao,Electronics,USB-C Cable,9,2691,UPI,Delivered
+ORD-40121,2026-01-01,East,Kolkata,Gaurav Pandey,Electronics,Power Bank,19,20881,Net Banking,Pending
+ORD-40122,2026-06-24,West,Mumbai,Swati Trivedi,Fashion,Sports Shoes,16,28784,UPI,Delivered
+ORD-40123,2026-02-03,West,Mumbai,Lakshya Anand,Electronics,USB-C Cable,9,2691,Debit Card,Delivered
+ORD-40124,2026-07-18,South,Bengaluru,Swati Trivedi,Grocery,Toor Dal 1kg,7,1155,UPI,Delivered
+ORD-40125,2026-05-20,South,Bengaluru,Aditi Fernandes,Fashion,Denim Jeans,2,2598,Debit Card,Delivered
+ORD-40126,2026-06-05,North,Jaipur,Gaurav Pandey,Grocery,Cooking Oil 1L,6,930,UPI,Pending
+ORD-40127,2026-08-07,East,Kolkata,Aditi Fernandes,Electronics,Wireless Earbuds,29,57971,Credit Card,Delivered
+ORD-40128,2026-02-11,North,Jaipur,Swati Trivedi,Grocery,Atta 10kg,13,5837,UPI,Delivered
+ORD-40129,2026-04-01,South,Chennai,Ansh Rao,Grocery,Cooking Oil 1L,2,310,UPI,Delivered
+ORD-40130,2026-06-09,South,Chennai,Reyansh Kapoor,Grocery,Tea 500g,6,1710,UPI,Delivered
+ORD-40131,2026-05-09,West,Mumbai,Ansh Rao,Grocery,Atta 10kg,3,1347,UPI,Delivered
+ORD-40132,2026-09-19,East,Kolkata,Aditi Fernandes,Grocery,Basmati Rice 5kg,14,9086,UPI,Pending
+ORD-40133,2026-07-27,South,Chennai,Ansh Rao,Electronics,USB-C Cable,12,3588,UPI,Delivered
+ORD-40134,2026-04-09,South,Hyderabad,Gaurav Pandey,Fashion,Backpack,4,3996,Net Banking,Delivered
+ORD-40135,2026-08-11,West,Mumbai,Ansh Rao,Home & Kitchen,Bedsheet Set,6,5394,Credit Card,Pending
+ORD-40136,2026-09-04,South,Bengaluru,Uday Sharma,Home & Kitchen,Bedsheet Set,10,8990,UPI,Delivered
+ORD-40137,2026-02-14,North,Delhi,Sanjay Qureshi,Home & Kitchen,Steel Bottle,12,4188,Wallet,Cancelled
+ORD-40138,2026-05-08,East,Kolkata,Lakshya Anand,Home & Kitchen,Mixer Grinder,8,20792,UPI,Pending
+ORD-40139,2026-07-06,West,Pune,Gaurav Pandey,Fashion,Sports Shoes,6,10794,Credit Card,Delivered
+ORD-40140,2026-06-14,North,Jaipur,Gaurav Pandey,Fashion,Denim Jeans,30,38970,Cash,Pending
+ORD-40141,2026-05-26,South,Hyderabad,Uday Sharma,Electronics,Bluetooth Speaker,28,41972,UPI,Delivered
+ORD-40142,2026-07-22,East,Kolkata,Uday Sharma,Electronics,Wireless Earbuds,24,47976,UPI,Pending
+ORD-40143,2026-09-08,West,Mumbai,Ansh Rao,Home & Kitchen,Mixer Grinder,8,20792,Net Banking,Delivered
+ORD-40144,2026-05-23,North,Delhi,Swati Trivedi,Grocery,Tea 500g,10,2850,Credit Card,Delivered
+ORD-40145,2026-08-25,South,Chennai,Kabir Reddy,Fashion,Backpack,2,1998,Credit Card,Pending
+ORD-40146,2026-02-28,North,Jaipur,Chirag Sharma,Home & Kitchen,Pressure Cooker,10,13990,Cash,Delivered
+ORD-40147,2026-09-04,South,Chennai,Swati Trivedi,Electronics,Wireless Earbuds,10,19990,Debit Card,Delivered
+ORD-40148,2026-04-21,East,Kolkata,Gaurav Pandey,Electronics,Bluetooth Speaker,5,7495,Cash,Cancelled
+ORD-40149,2026-01-26,South,Hyderabad,Swati Trivedi,Fashion,Denim Jeans,28,36372,UPI,Delivered
+ORD-40150,2026-01-19,South,Hyderabad,Gaurav Pandey,Home & Kitchen,Steel Bottle,7,2443,Cash,Delivered
+ORD-40151,2026-02-16,West,Mumbai,Gaurav Pandey,Grocery,Atta 10kg,10,4490,UPI,Pending
+ORD-40152,2026-03-24,North,Delhi,Reyansh Kapoor,Fashion,Sports Shoes,19,34181,UPI,Pending
+ORD-40153,2026-08-28,West,Mumbai,Chirag Sharma,Home & Kitchen,LED Bulb Pack,23,9177,Wallet,Delivered
+ORD-40154,2026-03-16,North,Delhi,Gaurav Pandey,Electronics,Wireless Earbuds,22,43978,Wallet,Cancelled
+ORD-40155,2026-08-31,West,Pune,Reyansh Kapoor,Home & Kitchen,Mixer Grinder,19,49381,Cash,Delivered
+ORD-40156,2026-09-17,West,Pune,Chirag Sharma,Fashion,Denim Jeans,27,35073,Debit Card,Pending
+ORD-40157,2026-03-19,West,Mumbai,Reyansh Kapoor,Home & Kitchen,Mixer Grinder,16,41584,Cash,Delivered
+ORD-40158,2026-04-07,North,Delhi,Kabir Reddy,Fashion,Cotton Kurta,2,1598,UPI,Pending
+ORD-40159,2026-02-16,West,Mumbai,Kabir Reddy,Grocery,Tea 500g,10,2850,Cash,Delivered
+ORD-40160,2026-09-01,North,Jaipur,Uday Sharma,Fashion,Sports Shoes,5,8995,Cash,Delivered
+ORD-40161,2026-04-30,South,Bengaluru,Aditi Singh,Electronics,Bluetooth Speaker,18,26982,Credit Card,Delivered
+ORD-40162,2026-05-25,South,Bengaluru,Kabir Reddy,Home & Kitchen,Pressure Cooker,6,8394,Credit Card,Delivered
+ORD-40163,2026-07-15,West,Pune,Reyansh Kapoor,Electronics,Smart Watch,27,80973,Cash,Delivered
+ORD-40164,2026-03-07,North,Jaipur,Uday Sharma,Electronics,Bluetooth Speaker,18,26982,Debit Card,Pending
+ORD-40165,2026-06-13,North,Delhi,Aditi Fernandes,Grocery,Tea 500g,13,3705,Net Banking,Delivered
+ORD-40166,2026-04-20,South,Chennai,Chirag Sharma,Grocery,Cooking Oil 1L,30,4650,UPI,Delivered
+ORD-40167,2026-07-07,North,Jaipur,Aditi Singh,Home & Kitchen,Bedsheet Set,22,19778,Wallet,Delivered
+ORD-40168,2026-03-22,West,Mumbai,Uday Sharma,Grocery,Atta 10kg,3,1347,UPI,Delivered
+ORD-40169,2026-01-07,South,Bengaluru,Chirag Sharma,Electronics,Power Bank,6,6594,UPI,Pending
+ORD-40170,2026-01-15,North,Jaipur,Kabir Reddy,Home & Kitchen,Steel Bottle,13,4537,UPI,Delivered
+ORD-40171,2026-09-09,South,Chennai,Aditi Fernandes,Electronics,Smart Watch,18,53982,UPI,Delivered
+ORD-40172,2026-01-05,North,Delhi,Lakshya Anand,Fashion,Cotton Kurta,2,1598,UPI,Delivered
+ORD-40173,2026-04-17,North,Delhi,Lakshya Anand,Home & Kitchen,LED Bulb Pack,5,1995,Net Banking,Pending
+ORD-40174,2026-07-25,South,Bengaluru,Lakshya Anand,Fashion,Silk Saree,13,45487,Net Banking,Pending
+ORD-40175,2026-02-21,South,Chennai,Lakshya Anand,Electronics,Smart Watch,9,26991,Credit Card,Delivered
+ORD-40176,2026-09-09,East,Kolkata,Chirag Sharma,Home & Kitchen,Mixer Grinder,22,57178,Cash,Delivered
+ORD-40177,2026-08-07,North,Jaipur,Sanjay Qureshi,Grocery,Tea 500g,12,3420,Net Banking,Cancelled
+ORD-40178,2026-05-05,North,Delhi,Reyansh Kapoor,Grocery,Atta 10kg,8,3592,UPI,Delivered
+ORD-40179,2026-07-22,West,Mumbai,Swati Trivedi,Electronics,Bluetooth Speaker,2,2998,Credit Card,Delivered
+ORD-40180,2026-04-21,West,Pune,Aditi Singh,Fashion,Denim Jeans,1,1299,UPI,Pending
+ORD-40181,2026-07-26,East,Kolkata,Lakshya Anand,Electronics,USB-C Cable,11,3289,Cash,Delivered
+ORD-40182,2026-01-12,North,Delhi,Gaurav Pandey,Electronics,Power Bank,11,12089,UPI,Pending
+ORD-40183,2026-09-07,South,Chennai,Lakshya Anand,Electronics,Wireless Earbuds,20,39980,Cash,Delivered
+ORD-40184,2026-03-06,North,Jaipur,Lakshya Anand,Home & Kitchen,Pressure Cooker,16,22384,Credit Card,Delivered
+ORD-40185,2026-01-02,North,Delhi,Uday Sharma,Home & Kitchen,Mixer Grinder,30,77970,Credit Card,Delivered
+ORD-40186,2026-04-20,South,Hyderabad,Aditi Singh,Electronics,USB-C Cable,9,2691,Credit Card,Delivered
+ORD-40187,2026-05-25,West,Pune,Uday Sharma,Grocery,Cooking Oil 1L,17,2635,Credit Card,Delivered
+ORD-40188,2026-06-21,West,Pune,Uday Sharma,Grocery,Basmati Rice 5kg,14,9086,UPI,Delivered
+ORD-40189,2026-06-16,North,Delhi,Lakshya Anand,Grocery,Toor Dal 1kg,15,2475,Wallet,Delivered
+ORD-40190,2026-05-12,East,Kolkata,Kabir Reddy,Home & Kitchen,Steel Bottle,20,6980,UPI,Delivered
+ORD-40191,2026-01-29,East,Kolkata,Gaurav Pandey,Electronics,Power Bank,25,27475,Wallet,Delivered
+ORD-40192,2026-08-04,West,Mumbai,Swati Trivedi,Electronics,Power Bank,10,10990,UPI,Delivered
+ORD-40193,2026-09-15,West,Mumbai,Aditi Singh,Electronics,Bluetooth Speaker,17,25483,Net Banking,Delivered
+ORD-40194,2026-08-07,East,Kolkata,Lakshya Anand,Fashion,Cotton Kurta,17,13583,UPI,Delivered
+ORD-40195,2026-04-08,South,Bengaluru,Aditi Fernandes,Electronics,Wireless Earbuds,3,5997,Debit Card,Delivered
+ORD-40196,2026-07-03,West,Mumbai,Lakshya Anand,Home & Kitchen,Steel Bottle,29,10121,UPI,Delivered
+ORD-40197,2026-01-24,South,Chennai,Lakshya Anand,Electronics,Bluetooth Speaker,24,35976,Credit Card,Pending
+ORD-40198,2026-04-27,East,Kolkata,Aditi Singh,Home & Kitchen,Pressure Cooker,9,12591,UPI,Delivered
+ORD-40199,2026-03-16,East,Kolkata,Sanjay Qureshi,Electronics,Wireless Earbuds,1,1999,UPI,Delivered
+ORD-40200,2026-02-21,West,Mumbai,Kabir Reddy,Electronics,USB-C Cable,9,2691,Debit Card,Pending
+ORD-40201,2026-07-12,West,Pune,Aditi Singh,Fashion,Cotton Kurta,8,6392,Cash,Pending
+ORD-40202,2026-06-30,West,Mumbai,Aditi Fernandes,Fashion,Sports Shoes,2,3598,Debit Card,Delivered
+ORD-40203,2026-06-11,South,Chennai,Gaurav Pandey,Grocery,Tea 500g,28,7980,UPI,Pending
+ORD-40204,2026-03-22,South,Chennai,Reyansh Kapoor,Electronics,Wireless Earbuds,6,11994,Net Banking,Delivered
+ORD-40205,2026-09-15,East,Kolkata,Reyansh Kapoor,Fashion,Silk Saree,11,38489,Debit Card,Delivered
+ORD-40206,2026-01-29,North,Jaipur,Aditi Fernandes,Fashion,Sports Shoes,17,30583,Debit Card,Pending
+ORD-40207,2026-09-18,North,Jaipur,Gaurav Pandey,Electronics,Smart Watch,4,11996,UPI,Pending
+ORD-40208,2026-06-30,South,Bengaluru,Sanjay Qureshi,Electronics,USB-C Cable,18,5382,UPI,Cancelled
+ORD-40209,2026-03-11,West,Pune,Ansh Rao,Electronics,Power Bank,27,29673,Debit Card,Delivered
+ORD-40210,2026-01-28,South,Bengaluru,Chirag Sharma,Fashion,Silk Saree,27,94473,Debit Card,Delivered
+ORD-40211,2026-05-14,West,Mumbai,Reyansh Kapoor,Fashion,Backpack,14,13986,Cash,Pending
+ORD-40212,2026-06-23,South,Bengaluru,Gaurav Pandey,Electronics,Smart Watch,28,83972,UPI,Delivered
+ORD-40213,2026-05-12,East,Kolkata,Aditi Fernandes,Grocery,Atta 10kg,28,12572,Cash,Delivered
+ORD-40214,2026-08-16,North,Jaipur,Aditi Singh,Home & Kitchen,Pressure Cooker,27,37773,Debit Card,Delivered
+ORD-40215,2026-06-20,West,Pune,Gaurav Pandey,Grocery,Tea 500g,26,7410,Debit Card,Delivered
+ORD-40216,2026-06-03,North,Delhi,Chirag Sharma,Electronics,Wireless Earbuds,20,39980,Credit Card,Delivered
+ORD-40217,2026-02-02,North,Delhi,Gaurav Pandey,Fashion,Silk Saree,1,3499,UPI,Delivered
+ORD-40218,2026-03-20,West,Pune,Swati Trivedi,Home & Kitchen,Bedsheet Set,26,23374,Cash,Delivered
+ORD-40219,2026-06-25,North,Jaipur,Chirag Sharma,Electronics,Power Bank,25,27475,Debit Card,Delivered
+ORD-40220,2026-06-22,South,Bengaluru,Aditi Singh,Electronics,Wireless Earbuds,4,7996,UPI,Delivered
+ORD-40221,2026-04-15,East,Kolkata,Kabir Reddy,Home & Kitchen,Bedsheet Set,1,899,Debit Card,Delivered
+ORD-40222,2026-01-14,North,Jaipur,Mihir Kulkarni,Grocery,Basmati Rice 5kg,5,3245,Debit Card,Cancelled
+ORD-40223,2026-06-05,North,Delhi,Kabir Reddy,Home & Kitchen,Steel Bottle,19,6631,Net Banking,Delivered
+ORD-40224,2026-04-03,South,Hyderabad,Aditi Singh,Home & Kitchen,Steel Bottle,29,10121,UPI,Delivered
+ORD-40225,2026-02-03,South,Chennai,Sanjay Qureshi,Electronics,Wireless Earbuds,10,19990,UPI,Delivered
+ORD-40226,2026-08-19,East,Kolkata,Chirag Sharma,Fashion,Backpack,5,4995,UPI,Delivered
+ORD-40227,2026-09-13,North,Delhi,Swati Trivedi,Fashion,Backpack,18,17982,Cash,Delivered
+ORD-40228,2026-04-26,North,Delhi,Chirag Sharma,Electronics,USB-C Cable,26,7774,Cash,Delivered
+ORD-40229,2026-07-04,East,Kolkata,Gaurav Pandey,Electronics,Smart Watch,15,44985,Credit Card,Delivered
+ORD-40230,2026-01-23,South,Hyderabad,Kabir Reddy,Home & Kitchen,Bedsheet Set,30,26970,Credit Card,Pending
+ORD-40231,2026-01-22,South,Hyderabad,Chirag Sharma,Home & Kitchen,Steel Bottle,8,2792,Credit Card,Delivered
+ORD-40232,2026-01-02,North,Jaipur,Gaurav Pandey,Grocery,Atta 10kg,16,7184,Wallet,Delivered
+ORD-40233,2026-01-14,West,Pune,Gaurav Pandey,Home & Kitchen,LED Bulb Pack,24,9576,Net Banking,Delivered
+ORD-40234,2026-06-04,East,Kolkata,Chirag Sharma,Home & Kitchen,Bedsheet Set,4,3596,Credit Card,Delivered
+ORD-40235,2026-02-02,South,Hyderabad,Kabir Reddy,Electronics,Smart Watch,12,35988,UPI,Delivered
+ORD-40236,2026-05-21,South,Chennai,Gaurav Pandey,Electronics,Smart Watch,30,89970,Debit Card,Delivered
+ORD-40237,2026-02-09,North,Jaipur,Mihir Kulkarni,Home & Kitchen,Pressure Cooker,21,29379,UPI,Delivered
+ORD-40238,2026-05-24,West,Mumbai,Aditi Fernandes,Home & Kitchen,Bedsheet Set,8,7192,Wallet,Pending
+ORD-40239,2026-02-22,South,Hyderabad,Chirag Sharma,Fashion,Sports Shoes,19,34181,Net Banking,Delivered
+ORD-40240,2026-03-26,North,Delhi,Ansh Rao,Home & Kitchen,Mixer Grinder,3,7797,Credit Card,Pending
+ORD-40241,2026-05-13,South,Chennai,Chirag Sharma,Fashion,Denim Jeans,28,36372,Net Banking,Delivered
+ORD-40242,2026-05-04,West,Pune,Aditi Singh,Home & Kitchen,LED Bulb Pack,5,1995,Cash,Delivered
+ORD-40243,2026-07-21,South,Bengaluru,Aditi Fernandes,Electronics,Power Bank,10,10990,UPI,Cancelled
+ORD-40244,2026-02-11,South,Chennai,Sanjay Qureshi,Home & Kitchen,LED Bulb Pack,3,1197,UPI,Delivered
+ORD-40245,2026-06-29,East,Kolkata,Reyansh Kapoor,Fashion,Sports Shoes,9,16191,Net Banking,Delivered
+ORD-40246,2026-08-13,South,Chennai,Aditi Singh,Grocery,Atta 10kg,3,1347,UPI,Delivered
+ORD-40247,2026-08-13,West,Mumbai,Kabir Reddy,Home & Kitchen,Mixer Grinder,14,36386,Wallet,Delivered
+ORD-40248,2026-03-03,East,Kolkata,Kabir Reddy,Electronics,Wireless Earbuds,27,53973,Cash,Delivered
+ORD-40249,2026-04-02,East,Kolkata,Lakshya Anand,Electronics,Bluetooth Speaker,19,28481,Credit Card,Delivered
+ORD-40250,2026-07-06,North,Delhi,Ansh Rao,Fashion,Denim Jeans,8,10392,Net Banking,Delivered
+ORD-40251,2026-07-06,West,Pune,Reyansh Kapoor,Grocery,Basmati Rice 5kg,17,11033,Net Banking,Delivered
+ORD-40252,2026-08-03,North,Delhi,Mihir Kulkarni,Electronics,Wireless Earbuds,9,17991,UPI,Pending
+ORD-40253,2026-08-03,West,Pune,Chirag Sharma,Fashion,Backpack,9,8991,UPI,Delivered
+ORD-40254,2026-07-11,North,Jaipur,Uday Sharma,Grocery,Atta 10kg,18,8082,Net Banking,Cancelled
+ORD-40255,2026-04-15,North,Jaipur,Gaurav Pandey,Home & Kitchen,Pressure Cooker,24,33576,Debit Card,Delivered
+ORD-40256,2026-08-01,West,Mumbai,Lakshya Anand,Electronics,Power Bank,11,12089,Cash,Delivered
+ORD-40257,2026-09-08,South,Chennai,Mihir Kulkarni,Fashion,Silk Saree,10,34990,Cash,Delivered
+ORD-40258,2026-07-11,East,Kolkata,Kabir Reddy,Fashion,Denim Jeans,28,36372,Credit Card,Cancelled
+ORD-40259,2026-01-26,East,Kolkata,Lakshya Anand,Home & Kitchen,LED Bulb Pack,6,2394,Debit Card,Delivered
+ORD-40260,2026-07-13,South,Hyderabad,Gaurav Pandey,Electronics,Smart Watch,3,8997,UPI,Pending
+ORD-40261,2026-04-22,East,Kolkata,Reyansh Kapoor,Grocery,Atta 10kg,4,1796,UPI,Delivered
+ORD-40262,2026-05-21,North,Delhi,Mihir Kulkarni,Grocery,Atta 10kg,10,4490,Cash,Pending
+ORD-40263,2026-03-10,South,Hyderabad,Uday Sharma,Home & Kitchen,Bedsheet Set,15,13485,Net Banking,Delivered
+ORD-40264,2026-07-19,South,Bengaluru,Uday Sharma,Home & Kitchen,Mixer Grinder,8,20792,Cash,Delivered
+ORD-40265,2026-02-20,North,Jaipur,Uday Sharma,Electronics,Smart Watch,14,41986,Wallet,Cancelled
+ORD-40266,2026-06-24,East,Kolkata,Kabir Reddy,Electronics,Bluetooth Speaker,9,13491,Cash,Cancelled
+ORD-40267,2026-06-26,West,Pune,Sanjay Qureshi,Grocery,Tea 500g,6,1710,Net Banking,Delivered
+ORD-40268,2026-01-23,North,Jaipur,Kabir Reddy,Grocery,Toor Dal 1kg,23,3795,Net Banking,Delivered
+ORD-40269,2026-06-04,North,Delhi,Kabir Reddy,Grocery,Tea 500g,13,3705,Cash,Delivered
+ORD-40270,2026-06-04,North,Delhi,Chirag Sharma,Fashion,Silk Saree,2,6998,Cash,Pending
+ORD-40271,2026-07-09,North,Delhi,Ansh Rao,Fashion,Sports Shoes,8,14392,Debit Card,Delivered
+ORD-40272,2026-07-08,North,Delhi,Ansh Rao,Grocery,Basmati Rice 5kg,17,11033,UPI,Delivered
+ORD-40273,2026-04-24,East,Kolkata,Ansh Rao,Home & Kitchen,Mixer Grinder,19,49381,Debit Card,Delivered
+ORD-40274,2026-03-21,West,Pune,Chirag Sharma,Home & Kitchen,Pressure Cooker,23,32177,UPI,Delivered
+ORD-40275,2026-09-18,South,Hyderabad,Sanjay Qureshi,Home & Kitchen,Mixer Grinder,5,12995,Cash,Cancelled
+ORD-40276,2026-07-23,South,Chennai,Lakshya Anand,Grocery,Cooking Oil 1L,3,465,Debit Card,Delivered
+ORD-40277,2026-04-17,North,Jaipur,Swati Trivedi,Electronics,USB-C Cable,7,2093,Credit Card,Delivered
+ORD-40278,2026-05-09,West,Mumbai,Gaurav Pandey,Grocery,Atta 10kg,19,8531,Net Banking,Delivered
+ORD-40279,2026-06-13,South,Hyderabad,Swati Trivedi,Fashion,Backpack,16,15984,Credit Card,Delivered
+ORD-40280,2026-05-12,West,Pune,Ansh Rao,Home & Kitchen,Bedsheet Set,28,25172,Debit Card,Cancelled
+ORD-40281,2026-08-26,East,Kolkata,Aditi Singh,Home & Kitchen,Pressure Cooker,26,36374,UPI,Cancelled
+ORD-40282,2026-08-21,East,Kolkata,Swati Trivedi,Home & Kitchen,Bedsheet Set,11,9889,UPI,Pending
+ORD-40283,2026-06-12,East,Kolkata,Lakshya Anand,Grocery,Cooking Oil 1L,16,2480,UPI,Delivered
+ORD-40284,2026-02-10,West,Mumbai,Gaurav Pandey,Fashion,Sports Shoes,1,1799,UPI,Delivered
+ORD-40285,2026-08-14,West,Mumbai,Sanjay Qureshi,Grocery,Atta 10kg,13,5837,UPI,Pending
+ORD-40286,2026-05-22,South,Chennai,Aditi Fernandes,Fashion,Sports Shoes,7,12593,Credit Card,Pending
+ORD-40287,2026-07-03,East,Kolkata,Sanjay Qureshi,Home & Kitchen,Pressure Cooker,14,19586,Credit Card,Delivered
+ORD-40288,2026-02-01,West,Pune,Swati Trivedi,Electronics,Bluetooth Speaker,24,35976,Wallet,Delivered
+ORD-40289,2026-03-16,South,Chennai,Reyansh Kapoor,Grocery,Atta 10kg,21,9429,UPI,Delivered
+ORD-40290,2026-05-21,West,Mumbai,Chirag Sharma,Electronics,Power Bank,18,19782,Debit Card,Delivered
+ORD-40291,2026-04-06,South,Bengaluru,Gaurav Pandey,Fashion,Silk Saree,3,10497,Credit Card,Delivered
+ORD-40292,2026-03-17,South,Hyderabad,Swati Trivedi,Home & Kitchen,Steel Bottle,8,2792,Cash,Delivered
+ORD-40293,2026-01-22,West,Pune,Lakshya Anand,Electronics,Power Bank,13,14287,UPI,Pending
+ORD-40294,2026-03-18,South,Chennai,Sanjay Qureshi,Electronics,Bluetooth Speaker,29,43471,Debit Card,Pending
+ORD-40295,2026-03-27,South,Bengaluru,Chirag Sharma,Home & Kitchen,Pressure Cooker,16,22384,Credit Card,Delivered
+ORD-40296,2026-05-12,North,Jaipur,Gaurav Pandey,Electronics,Power Bank,20,21980,UPI,Pending
+ORD-40297,2026-05-17,North,Jaipur,Aditi Fernandes,Electronics,Bluetooth Speaker,16,23984,UPI,Cancelled
+ORD-40298,2026-05-13,South,Hyderabad,Reyansh Kapoor,Electronics,USB-C Cable,21,6279,UPI,Pending
+ORD-40299,2026-08-23,East,Kolkata,Uday Sharma,Home & Kitchen,LED Bulb Pack,3,1197,Debit Card,Cancelled
+ORD-40300,2026-03-14,North,Jaipur,Reyansh Kapoor,Electronics,Smart Watch,19,56981,UPI,Delivered
