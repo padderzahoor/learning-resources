@@ -16,7 +16,7 @@ Place practice workbooks in `exercises/`.
 | M06 | Charts & Dashboards | `M06_Excel_Practice.xlsx` | `M06_Answer_Key.xlsx` |
 | M07 | Advanced Formulas & Dynamic Arrays | `M07_Excel_Practice.xlsx` | `M07_Answer_Key.xlsx` |
 
-The M06 supporting dashboard PDF belongs in `exercises/` or a module-specific `supporting-files/` folder.
+The M06 supporting dashboard PDF is included in `exercises/`.
 
 ## File separation
 
