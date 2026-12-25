@@ -1,6 +1,6 @@
 # Excel datasets
 
-This directory is reserved for the CSV datasets used by the Excel practice modules.
+This directory contains the CSV datasets used by the Excel practice modules.
 
 ## Dataset inventory
 
@@ -58,5 +58,3 @@ This directory is reserved for the CSV datasets used by the Excel practice modul
 - `M07_Student_Marks.csv`
 
 **Inventory:** 39 CSV files across Modules M01–M07.
-
-The original dataset archive is available in this ChatGPT Project's sources. The CSV files themselves still need to be committed to this public repository; this inventory does not represent a completed binary/data upload.
