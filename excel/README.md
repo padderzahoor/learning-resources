@@ -21,8 +21,9 @@ The M06 supporting dashboard PDF belongs in `exercises/` or a module-specific `s
 ## File separation
 
 - `exercises/` contains student-facing workbooks and supporting material.
+- `datasets/` contains the 39 supporting CSV datasets for Modules M01–M07. See the [dataset inventory](datasets/README.md).
 - `answer-keys/` contains the six supplied answer-key workbooks only.
 
-**Missing supporting data:** The original workbooks refer to CSV datasets, but those CSV files were not present in the supplied ZIP archive. They are not fabricated here; they must be added when available.
+**Answer-key status:** No separate answer key was supplied for M01. Do not infer or invent one.
 
 © 2026 Padder Zahoor. All rights reserved. See the repository [copyright and use terms](../README.md#copyright-and-use).
