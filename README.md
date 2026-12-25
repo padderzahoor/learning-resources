@@ -13,14 +13,14 @@ Exercises and their answer keys are stored separately. Try the exercise first, t
 
 - `exercises/` — student-facing problem sets and practice files.
 - `answer-keys/` — worked answers and solution files. These are separate from the exercises.
-- Supporting datasets and reference files are stored alongside the relevant module when available.
+- `datasets/` — supporting datasets used in the relevant modules.
 
 ## Important notes
 
-- An answer key is included only when one was supplied and checked for presence.
+- An answer key is included only when one was supplied.
 - Excel Module 01 currently has no supplied answer key.
 - Python Exercise 09 (File I/O) currently has no supplied solution.
-- Some Excel workbooks refer to supporting CSV datasets that were not included in the uploaded archive. Those datasets will be added when available.
+- The Excel collection includes 39 CSV datasets across Modules M01–M07.
 
 ## Copyright and use
 
